@@ -672,23 +672,23 @@ Sunder Charms			1					23899	Cold Rupture	30	Flame Rift	30	Crack of the Heavens	2
 Andariel			7	983	983	983	1024	19	"gld,mul=1280"	11	Act 2 Equip A	19	Act 2 Junk	15	Act 2 Good	3																			0
 Andariel (N)			7	983	983	983	1024	19	"gld,mul=1536"	11	Act 2 (N) Equip A	19	Act 2 (N) Junk	15	Act 2 (N) Good	3																			0
 Andariel (H)			7	983	983	983	1024	19	"gld,mul=2048"	11	Act 2 (H) Equip A	19	Act 2 (H) Junk	15	Act 2 (H) Good	3	tes	1																	0
-Andarielq			7	995	995	1024	1024	19	Act 2 Equip A	19	Act 2 Good	3																							0
-Andarielq Desecrated A	20	13	7	995	995	1024	1024	19	Act 2 Equip A	19	Act 2 Good	3																							0
-Andarielq Desecrated B	20	32	7	995	995	1024	1024	19	Act 4 Equip B	19	Act 4 Good	3																							0
-Andarielq Desecrated C	20	48	7	995	995	1024	1024	19	Act 3 (N) Equip A	19	Act 3 (N) Good	3																							0
-Andarielq (N)			7	995	995	1024	1024	19	Act 2 (N) Equip A	19	Act 2 (N) Good	3																							0
-Andarielq (N) Desecrated A	20	43	7	995	995	1024	1024	19	Act 2 (N) Equip A	19	Act 2 (N) Good	3																							0
-Andarielq (N) Desecrated B	20	57	7	995	995	1024	1024	19	Act 4 (N) Equip B	19	Act 4 (N) Good	3																							0
-Andarielq (N) Desecrated C	20	73	7	995	995	1024	1024	19	Act 3 (H) Equip A	19	Act 3 (H) Good	3																							0
-Andarielq (H)			7	995	995	1024	1024	19	Act 2 (H) Equip A	19	Act 2 (H) Good	3	tes	1																					0
-Andarielq Item (H) Desecrated A			7	995	995	1024	1024	19	Act 3 (H) Equip B	19	Act 3 (H) Good	3	tes	1																					0
-Andarielq Item (H) Desecrated B			7	995	995	1024	1024	19	Act 3 (H) Equip C	19	Act 3 (H) Good	3	tes	1																					0
-Andarielq Item (H) Desecrated C			7	995	995	1024	1024	19	Act 4 (H) Equip A	19	Act 4 (H) Good	3	tes	1																					0
-Andarielq Item (H) Desecrated D			7	995	995	1024	1024	19	Act 4 (H) Equip B	19	Act 4 (H) Good	3	tes	1																					0
-Andarielq Item (H) Desecrated E			7	995	995	1024	1024	19	Act 4 (H) Equip C	19	Act 4 (H) Good	3	tes	1																					0
-Andarielq Item (H) Desecrated F			7	995	995	1024	1024	19	Act 5 (H) Equip A	19	Act 5 (H) Good	3	tes	1																					0
-Andarielq Item (H) Desecrated G			7	995	995	1024	1024	19	Act 5 (H) Equip B	19	Act 5 (H) Good	3	tes	1																					0
-Andarielq Item (H) Desecrated H			7	995	995	1024	1024	19	Act 5 (H) Equip C	19	Act 5 (H) Good	3	tes	1																					0
+Andarielq			7	995	995	1024		19	Act 2 Equip A	19	Act 2 Good	3																							0
+Andarielq Desecrated A	20	13	7	995	995	1024		19	Act 2 Equip A	19	Act 2 Good	3																							0
+Andarielq Desecrated B	20	32	7	995	995	1024		19	Act 4 Equip B	19	Act 4 Good	3																							0
+Andarielq Desecrated C	20	48	7	995	995	1024		19	Act 3 (N) Equip A	19	Act 3 (N) Good	3																							0
+Andarielq (N)			7	995	995	1024		19	Act 2 (N) Equip A	19	Act 2 (N) Good	3																							0
+Andarielq (N) Desecrated A	20	43	7	995	995	1024		19	Act 2 (N) Equip A	19	Act 2 (N) Good	3																							0
+Andarielq (N) Desecrated B	20	57	7	995	995	1024		19	Act 4 (N) Equip B	19	Act 4 (N) Good	3																							0
+Andarielq (N) Desecrated C	20	73	7	995	995	1024		19	Act 3 (H) Equip A	19	Act 3 (H) Good	3																							0
+Andarielq (H)			7	995	995	1024		19	Act 2 (H) Equip A	19	Act 2 (H) Good	3	tes	1																					0
+Andarielq Item (H) Desecrated A			7	995	995	1024		19	Act 3 (H) Equip B	19	Act 3 (H) Good	3	tes	1																					0
+Andarielq Item (H) Desecrated B			7	995	995	1024		19	Act 3 (H) Equip C	19	Act 3 (H) Good	3	tes	1																					0
+Andarielq Item (H) Desecrated C			7	995	995	1024		19	Act 4 (H) Equip A	19	Act 4 (H) Good	3	tes	1																					0
+Andarielq Item (H) Desecrated D			7	995	995	1024		19	Act 4 (H) Equip B	19	Act 4 (H) Good	3	tes	1																					0
+Andarielq Item (H) Desecrated E			7	995	995	1024		19	Act 4 (H) Equip C	19	Act 4 (H) Good	3	tes	1																					0
+Andarielq Item (H) Desecrated F			7	995	995	1024		19	Act 5 (H) Equip A	19	Act 5 (H) Good	3	tes	1																					0
+Andarielq Item (H) Desecrated G			7	995	995	1024		19	Act 5 (H) Equip B	19	Act 5 (H) Good	3	tes	1																					0
+Andarielq Item (H) Desecrated H			7	995	995	1024		19	Act 5 (H) Equip C	19	Act 5 (H) Good	3	tes	1																					0
 Andarielq (H) Desecrated A	20	74	-2					0	Sunder Charms	1	Andarielq Item (H) Desecrated A	1																							0
 Andarielq (H) Desecrated B	20	78	-2					0	Sunder Charms	1	Andarielq Item (H) Desecrated B	1																							0
 Andarielq (H) Desecrated C	20	81	-2					0	Sunder Charms	1	Andarielq Item (H) Desecrated C	1																							0
@@ -710,9 +710,9 @@ Duriel (H) - Base Desecrated A			7	983	983	983	1024	19	"gld,mul=2048"	11	Act 4 (
 Duriel (H) - Base Desecrated B			7	983	983	983	1024	19	"gld,mul=2048"	11	Act 5 (H) Equip A	19	Act 5 (H) Junk	15	Act 5 (H) Good	3	tes	2																	0
 Duriel (H) - Base Desecrated C			7	983	983	983	1024	19	"gld,mul=2048"	11	Act 5 (H) Equip B	19	Act 5 (H) Junk	15	Act 5 (H) Good	3	tes	2																	0
 Duriel (H) - Base Desecrated D			7	983	983	983	1024	19	"gld,mul=2048"	11	Act 5 (H) Equip C	19	Act 5 (H) Junk	15	Act 5 (H) Good	3	tes	2																	0
-Durielq - Base			7	993	993	1024	1024	19	Act 3 Equip A	19	Act 3 Good	3																							0
-Durielq (N) - Base			7	993	993	1024	1024	19	Act 3 (N) Equip A	19	Act 3 (N) Good	3																							0
-Durielq (H) - Base			7	993	993	1024	1024	19	Act 3 (H) Equip A	19	Act 3 (H) Good	3	tes	2																					0
+Durielq - Base			7	993	993	1024		19	Act 3 Equip A	19	Act 3 Good	3																							0
+Durielq (N) - Base			7	993	993	1024		19	Act 3 (N) Equip A	19	Act 3 (N) Good	3																							0
+Durielq (H) - Base			7	993	993	1024		19	Act 3 (H) Equip A	19	Act 3 (H) Good	3	tes	2																					0
 Radament			5	900	900	900	1024	19	"gld,mul=1280"	11	Act 3 Equip B	19	Act 3 Junk	15	Act 3 Good	3																			0
 Radament Desecrated A	21	19	5	900	900	900	1024	19	"gld,mul=1280"	11	Act 3 Equip B	19	Act 3 Junk	15	Act 3 Good	3																			0
 Radament Desecrated B	21	33	5	900	900	900	1024	19	"gld,mul=1280"	11	Act 4 Equip B	19	Act 4 Junk	15	Act 4 Good	3																			0
@@ -1041,8 +1041,8 @@ ROP			1	1024				0	Diablo	1																									0
 ROP (N)			1	1024				0	Diablo (N)	4	Annihilus	1																							0
 ROP (H)			-2	1024				0	Annihilus	1	Uber Item	1																							0
 Countess Rune			3					5	Runes 7	15																									0
-Countess Rune (N)			3					5	Runes 11	15																									0
-Countess Rune (H)			3					5	Runes 17	15																									0
+Countess Rune (N)			4					5	Runes 11	15																									0
+Countess Rune (H)			5					5	Runes 17	15																									0
 Countess Rune (H) Desecrated A			1					0	r13	10	r14	9	r15	8	r16	7	r17	6	r18	5	r19	4	r20	3	r21	2	r22	1							0
 Countess Rune (H) Desecrated B			1					0	Countess Rune (H) Desecrated A	100	r23	9	r24	8	r25	7	r26	6	r27	5	r28	4	r29	3	r30	2	r31	1							0
 Countess Rune (H) Desecrated C			1					0	Countess Rune (H) Desecrated B	100	r32	2	r33	1																					0
@@ -1070,7 +1070,7 @@ Countess (N) Desecrated A	35	45	-2	883	883	983	1024	0	Countess Item (N) Desecrat
 Countess (N) Desecrated B	35	59	-2	883	883	983	1024	0	Countess Item (N) Desecrated B	1	Countess Rune (N)	1																							0
 Countess (N) Desecrated C	35	73	-2	883	883	983	1024	0	Countess Item (N) Desecrated C	1	Countess Rune (N)	1																							0
 Countess (H)			-2	883	883	983	1024	0	Countess Item (H)	1	Countess Rune (H)	1																							0
-Countess (H) Desecrated A	35	82	-3	883	883	983	1024	0	Sunder Charms	1	Countess Item (H) Desecrated A	1	Countess Rune (H) Desecrated a	1																					0
+Countess (H) Desecrated A	35	82	-3	883	883	983	1024	0	Sunder Charms	1	Countess Item (H) Desecrated A	1	Countess Rune (H) Desecrated A	1																					0
 Countess (H) Desecrated B	35	84	-3	883	883	983	1024	0	Sunder Charms	1	Countess Item (H) Desecrated B	1	Countess Rune (H) Desecrated A	1																					0
 Countess (H) Desecrated C	35	87	-3	883	883	983	1024	0	Sunder Charms	1	Countess Item (H) Desecrated C	1	Countess Rune (H) Desecrated A	1																					0
 Countess (H) Desecrated D	35	90	-3	883	883	983	1024	0	Sunder Charms	1	Countess Item (H) Desecrated D	1	Countess Rune (H) Desecrated B	1																					0
@@ -1140,4 +1140,5 @@ Act 4 (H) Super Cx Desecrated	39	87	-2					0	Sunder Charms	1	Act 4 (H) Super Cx	
 Act 5 (H) Super Ax Desecrated	39	90	-2					0	Sunder Charms	1	Act 5 (H) Super Ax	1																							0
 Act 5 (H) Super Bx Desecrated	39	93	-2					0	Sunder Charms	1	Act 5 (H) Super Bx	1																							0
 Act 5 (H) Super Cx Desecrated	39	96	-2					0	Sunder Charms	1	Act 5 (H) Super Cx	1																							0
+Special		99	-3		1024			0	6cs	1	ult	1	ci0	1																					0
 Uber Item			4	1024	1024	512	0	0	Act 5 (H) Uitem C	1																									0
