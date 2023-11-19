@@ -250,7 +250,7 @@ Thudergod's Vigor	246	100	1			1		55	47	zhb	War Belt		5	5000								gethit-skill	
 Elite Uniques																																																																							0
 Harlequin Crest	248	100	1			1		69	62	uap	Shako		3	5000	cgrn	cgrn						allskills		2	2	hp/lvl	12			mana/lvl	12			mag%		50	50	red-dmg%		10	10	str		2	2	dex		2	2	vit		2	2	enr		2	2														0
 Veil of Steel	249	100	1			1		77	73	uhm	Spired Helm		3	5000	lgry	lgry						res-all		50	50	ac%		60	100	str		15	30	vit		15	30	light		-4	-4	dur		20	40	ac		140	140	*mana		-30	-30	red-dmg%		10	25														0
-The Gladiator's Bane	250	100	1			1		85	85	utu	Wire Fleece		3	5000	lgry	lgry						ac%		200	300	dmg%		200	200	red-dmg%		10	15	thorns		100	100	res-pois-len		50	50	dur		103	103	balance2		50	50	ac		100	100	nofreeze		1	1	sock		1	2	move2		30	40						0
+The Gladiator's Bane	250	100	1			1		85	85	utu	Wire Fleece		3	5000	lgry	lgry						ac%		200	300	dmg%		200	200	red-dmg%		10	15	thorns		100	100	res-pois-len		50	50	dur		103	103	balance2		50	50	res-pois-len		50	50	nofreeze		1	1	sock		1	2	move2		30	40						0
 Arkaine's Valor	251	100	1			1		85	85	upl	Balrog Skin		3	5000	lred	lred						ac%		200	250	balance2		50	50	allskills		2	3	red-dmg%		20	25	vit/lvl	10			ease		-50	-50	mana/lvl	16																								0
 Blackoak Shield	252	100	1			1		67	61	uml	Luna		3	5000	dblu	dblu		invsmlu				allskills		2	2	ac%		160	200	cast2		30	40	block		20	30	red-dmg%		5	15	all-stats		5	10	mana%		10	20	hp%		10	20	block2		40	50	balance2		40	60	res-all		25	40						0
 Stormshield	253	100	1			1		77	73	uit	Monarch		3	5000	cblu	cblu		invkitu				ac/lvl	30			red-dmg%		35	35	str		30	30	indestruct		1	1	block2		35	35	res-ltng		25	25	block		25	25	res-cold		60	60	light-thorns		10	10														0
@@ -331,7 +331,7 @@ Spiritkeeper	327	100	1			1		75	67	drd	earth spirit		5	5000								ac%		200	250	b
 Hellrack	328	100	1			1		84	76	6hx	colossus crossbow		5	5000	cred			invhxbu				dmg%		180	230	dmg-elem	33	63	324	swing2		20	20	att%		100	150	sock		2	2	charged	Immolation Arrow	150	18																										0
 Alma Negra	329	100	1			1		85	77	pac	sacred rondache		5	5000	blac	blac						ac%		180	210	block2		30	30	pal		2	2	block		20	20	red-mag		20	30	att%		50	100	dmg%		100	200	sock		2	3																		0
 Darkforge Spawn	330	100	1			1		72	64	nef	bloodlord skull		5	5000	cred	cred						ac%		140	180	cast2		30	30	mana%		10	10	skilltab	6	1	3	skilltab	7	1	3	skilltab	8	1	3																										0
-Widowmaker	331	100	1			1		73	65	6sw	ward bow		5	5000	dred	dred		invswbu				dmg%		350	450	deadly		50	70	ignore-ac		1	1	magicarrow		20	20	oskill	Guided Arrow	5	10	swing2		30	40																										0
+Widowmaker	331	100	1			1		73	65	6sw	ward bow		5	5000	dred	dred		invswbu				dmg%		300	400	deadly		50	70	ignore-ac		1	1	magicarrow		20	20	oskill	Guided Arrow	3	3	swing2		30	40																										0
 Bloodraven's Charge	332	100	1			1		79	71	amb	matriarchal bow		5	5000	dgld	dgld		invswbu				dmg%		290	350	att%		200	300	explosivearrow		30	35	skilltab	0	3	5	charged	Revive	30	20	swing2		30	40	dmg-norm		25	50																						0
 Ghostflame	333	100	1			1		70	62	7bl	legend spike		5	5000	cblu	cblu						dmg%		190	240	ignore-ac		1	1	dmg-mag		108	108	manasteal		10	15	ethereal		1	1	indestruct		1	1	light		2	2																						0
 Shadowkiller	334	100	1			1		85	78	7cs	battle cestus		5	5000				invaxfu				dmg%		170	220	reduce-ac		25	25	freeze		2	2	mana-kill		10	15	hit-skill	Frost Nova	33	8	ethereal		1	1	indestruct		1	1																						0
@@ -409,7 +409,7 @@ Bone Break	405	100		2	2	1		69	75	cm3	charm		3	5000	whit	whit						pierce-immunit
 Black Cleft	406	100		2	2	1		69	75	cm3	charm		3	5000	lgry	lgry						pierce-immunity-magic		300	300	res-mag		-65	-45																																										0
 Ghost Touch	901	100	1			1		84	85	utg	crusader gauntlets		3	5000	lgry	lgry						lifesteal		5	10	res-all		10	20	red-dmg%		5	15	swing2		20	30	att%		15	25	ac		70	120	crush		10	15	manasteal		5	10	dmg%		30	50														0
 Demon Leash	902	100	1			1		85	86	uhc	colossus girdle		3	5000	dred	dred						lifesteal		6	15	res-all		5	15	red-dmg%		8	20	balance2		15	25	manasteal		3	8	ac%		120	170																										0
-Valkyrie Flame	903	100	1			1		90	90	amc	grand matron bow		5	5000	dgld	dgld						ama		2	2	dmg/lvl	25			dmg-mag		50	200	lifesteal		6	10	knock		1	1	dmg%		200	300	swing2		40	60	noheal		1	1	dmg		50	50														0
+Valkyrie Flame	903	100	1			1		90	85	amc	grand matron bow		5	5000	dgld	dgld						ama		2	2	dmg/lvl	25			dmg-mag		50	200	lifesteal		6	10	knock		1	1	dmg%		200	300	swing2		40	60	noheal		1	1	dmg		50	50														0
 Spirit Walker	904	100	1			1		86	87	utb	mirrored boots		3	5000	dblu	dblu						move2		40	50	res-pois-len		75	75	res-all		10	15	ac%		120	150	crush		20	30	str		20	30	res-pois-max		10	10																						0
 Wythal's Delight	905	100	1			1		80	81	ukp	hydraskull		3	5000	bwht	bwht						red-dmg%		5	15	res-all		10	20	allskills		1	3	hp%		10	20	res-pois-len		50	50	nofreeze		1	1																										0
 Iron Leech	906	100	1			1		88	90	uhl	giant conch		3	5000	dpur	dpur						lifesteal		5	12	manasteal		5	12	ac%		100	150	sock		2	3	deadly		10	20	balance2		20	30	crush		10	15																						0
