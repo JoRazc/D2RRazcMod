@@ -185,9 +185,9 @@ Husoldal Evo	181	100	1			1		52	44	9h9	Bec-de-Corbin		5	5000								regen		20	20	
 Grim's Burning Dead	182	100	1			1		52	45	9wc	Grim Scythe		5	5000	cred	cred						dmg-fire		131	232	res-fire		45	45	dmg%		140	180	thorns		8	8	ease		-50	-50	nec		3	3	reduce-ac		50	50	ac%		20	20	att		200	250														0
 Razorswitch	183	100	1			1		36	28	8ss	Jo Staff		5	5000	lpur							cast3		30	30	thorns		15	15	mana		175	175	hp		80	80	red-mag		15	15	res-all		50	50	allskills		3	3																						0
 Ribcracker	184	100	1			1		39	31	8ls	Quarterstaff		5	5000	lblu	lblu						dmg-norm		30	65	dmg%		200	300	crush		50	50	dex		15	15	ac		100	100	ac%		100	100	balance2		50	50	swing2		50	50	dur		100	100														0
-Chromatic Ire	185	100	1			1		43	35	8cs	Cedar Staff		5	5000				invcstu				sor		3	3	res-all		20	40	cast1		20	20	light-thorns		20	20	hp%		20	25	skill	61	1	1	skill	63	1	1	skill	65	1	1																		0
-Warpspear	186	100	1			1		47	39	8bs	Gothic Staff		5	5000	cblu	cblu						sor		3	3	ignore-ac		1	1	skill	54	3	3	skill	43	3	3	skill	58	3	3	ac-miss		250	250																										0
-Skullcollector	187	100	1			1		49	41	8ws	Rune Staff		5	5000	blac	blac		inv8wsu				mana%		20	20	mana-kill		20	20	allskills		2	2	mag%/lvl	8																																				0
+Chromatic Ire	185	100	1			1		43	35	8cs	Cedar Staff		5	5000				invcstu				sor		3	3	res-all		20	40	cast1		40	50	light-thorns		20	20	hp%		20	25	skill	61	3	3	skill	63	3	3	skill	65	3	3																		0
+Warpspear	186	100	1			1		47	39	8bs	Gothic Staff		5	5000	cblu	cblu						sor		3	3	cast2		30	40	skill	54	3	3	skill	43	3	3	skill	58	3	3	ac-miss		250	250	res-all		20	30	move2		20	20																		0
+Skullcollector	187	100	1			1		49	41	8ws	Rune Staff		5	5000	blac	blac		inv8wsu				mana%		20	30	regen-mana		100	150	allskills		4	4	mag%/lvl	8			res-all		20	40	ac		200	300	hp%		20	30	cast2		20	30																		0
 Skystrike	188	100	1			1		36	28	8sb	Edge Bow		5	5000								dmg-ltng		1	250	att		100	100	enr		10	10	swing3		30	30	dmg%		150	200	hit-skill	56	2	6	ama		1	1																						0
 Riphook	189	100	1			1		39	31	8hb	Razor Bow		5	5000	cred	cred						openwounds		30	30	dmg%		180	220	slow		30	30	mana		35	35	swing2		30	30	lifesteal		7	10																										0
 Kuko Shakaku	190	100	1			1		41	33	8lb	CedarBow		5	5000	lpur	lpur		inv8lbu				skill	27	3	3	explosivearrow		20	20	dmg%		180	220	pierce		50	50	dmg-fire		40	180	skilltab	0	3	3																										0
@@ -346,7 +346,7 @@ Steelpillar	342	100	1			1		77	69	7p7	war pike		3	5000								dmg%		300	400	swing
 Nightwing's Veil	343	100	1			1		75	67	uhm	spired helm		3	5000	cblu	cblu						ac%		90	200	allskills		2	2	dex		10	40	abs-cold		5	15	half-freeze		1	1	extra-cold		10	25	ease		-50	-50	lifesteal		5	10	deadly		10	15	nofreeze		1	1										0
 Crown of Ages	344	100	1			1		86	82	urn	corona		3	5000	dgld	dgld						balance2		30	30	res-all		20	35	allskills		1	2	ac		100	350	indestruct		1	1	red-dmg%		10	20	ac%		50	100	sock		2	3	lifesteal		5	10														0
 Andariel's Visage	345	100	1			1		85	83	usk	demonhead		3	5000	dred	dred						ac%		100	250	res-pois		70	70	allskills		2	2	res-pois-max		10	15	swing2		20	30	str		25	30	gethit-skill	92	5	15	sock		1	3	lifesteal		8	15	res-fire		-30	-30										0
-Darkfear	346	100				1				ulm	armet		5	5000	blac			invhlmu																																																					0
+Darkfear	346	100				1				ulm	armet		5	5000	blac	blac		invhlmu																																																					0
 Dragonscale	347	100	1			1		84	80	pae	zakarum shield		3	5000	dred	dred						ac%		170	200	abs-fire%		10	20	res-fire-max		10	10	str		15	25	dmg-fire		211	371	oskill	Hydra	10	15	extra-fire		15	15	sock		2	4	pal		2	2	block2		30	30	block		25	25						0
 Steel Carapice	348	100	1			1		74	66	uul	shadow plate		3	5000	dgry	dgry						ac%		200	250	balance2		50	60	red-dmg%		10	15	res-all		30	50	sock		2	4	rep-dur	5			gethit-skill	Iron Maiden	8	20	oskill	Teleport	1	1	nofreeze		1	1														0
 Medusa's Gaze	349	100	1			1		84	76	uow	aegis		3	5000	lred	lred		invtowu				ac%		200	300	slow		50	50	gethit-skill	Lower Resist	10	17	lifesteal		5	9	hit-skill	Nova	5	30	res-all		35	60	sock		2	4	block		20	30	block2		30	40														0
@@ -354,25 +354,25 @@ Ravenlore	350	100	1			1		82	74	dre	sky spirit		3	5000	dgld	dgld						ac%		120	15
 Boneshade	351	100	1			1		84	79	7bw	lich wand		3	5000	dgry	dgry		invbwnu				nec		2	2	cast2		25	25	skill	Teeth	4	5	skill	Bone Armor	4	5	skill	Bone Spear	2	3	skill	Bone Spirit	1	2	skill	Bone Wall	2	3																						0
 Nethercrow	352	100				1							3	5000	cblu	cblu																																																							0
 Flamebellow	353	100	1			1		79	71	7gs	balrog blade		3	5000	cred	cred		invgisu				dmg%		170	240	dmg-fire		233	482	fireskill		3	3	abs-fire%		20	30	hit-skill	Firestorm	12	16	str		10	20	vit		5	10	oskill	Inferno	12	18																		0
-Fathom	354	100	1			1		81	73	obf	dimensional shard		3	5000	lblu							sor		3	3	extra-cold		15	30	cast2		20	20	res-fire		25	40	res-ltng		25	40																														0
+Fathom	354	100	1			1		81	73	obf	dimensional shard		3	5000	lblu	lblu						sor		3	3	extra-cold		15	30	cast2		20	20	res-fire		25	40	res-ltng		25	40																														0
 Wolfhowl	355	100	1			1		85	79	bac	fury visor		3	5000	cred	cred						ac%		120	150	skilltab	14	2	3	str		8	15	dex		8	15	vit		8	15	oskill	Wearwolf	3	6	charged	Summon Fenris	18	15	oskill	Shape Shifting	3	6	oskill	Feral Rage	3	6														0
 Spirit Ward	356	100	1			1		76	68	uts	ward		3	5000	dblu	dblu		invgtsu				ac%		250	350	nofreeze		1	1	res-all		30	40	block		20	30	block2		25	25	gethit-skill	Fade	5	20	sock		1	2	dmg%		200	300																		0
 Kira's Guardian	357	100	1			1		85	77	ci2	tiara		3	5000	blac	blac						ac		50	220	res-all		50	70	nofreeze		1	1	balance2		20	20	sock		1	3	allskills		1	3																										0
 Ormus' Robes	358	100	1			1		83	75	uui	dusk shroud		3	5000	blac	blac						ac%		100	150	cast2		30	40	extra-fire		10	15	extra-cold		10	15	extra-ltng		10	15	regen-mana		100	100	skill-rand	3	36	60	allskills		2	3																		0
-Gheed's Fortune	359	100	1			1		70	62	cm3	charm	1	3	5000	lgld							mag%		20	40	gold%		80	160	cheap		10	15																																						0
+Gheed's Fortune	359	100	1			1		70	62	cm3	charm	1	3	5000	lgld	lgld						mag%		20	40	gold%		80	160	cheap		10	15																																						0
 Stormlash	360	100	1			1		86	82	7fl	scourge		3	5000	dgry	dgry						dmg%		240	300	swing2		30	30	hit-skill	Static Field	15	10	hit-skill	Tornado	20	18	dmg-ltng		1	473	light-thorns		30	30	crush		33	33	abs-ltng		3	9																		0
 Halaberd's Reign	361	100	1			1		85	77	bae	conqueror crown		3	5000								ac%		200	300	skilltab	13	2	2	bar		2	2	balance2		30	40	regen		25	40	skill	Battle Orders	3	5	skill	Battle Command	3	5	sock		1	2	dmg%		50	100														0
-Warriv's Warder	362	100	1			1		85	72	cm2	charm	1	5	5000	dred	dred						pierce-ltng		5	10	extra-ltng		5	10	pierce-fire		5	10	extra-fire		5	10	extra-cold		10	20																														0
+Warriv's Warder	362	100	1			2		85	72	cm3	charm	1	5	5000	dblu	dblu						pierce-ltng		5	10	extra-ltng		5	10	pierce-fire		5	10	extra-fire		5	10	extra-cold		10	20																														0
 Spike Thorn	363	100	1			1		78	70	upk	blade barrier		5	5000	dyel	dyel		invspku				ac%		150	200	thorns/lvl	35			deadly		10	15	balance2		30	30	red-dmg%		20	30	sock		2	2	block		25	25	dmg%		100	200																		0
 Dracul's Grasp	364	100	1			1		84	76	uvg	vampirebone gloves		5	5000	dred	dred						ac%		90	120	lifesteal		7	10	openwounds		25	25	hit-skill	Life Tap	5	10	heal-kill		5	10	str		10	15	deadly		10	15																						0
 Frostwind	365	100	1			1		78	70	7ls	cryptic sword		5	5000	cblu	cblu		invlsdu				dmg%		180	230	freeze		4	4	half-freeze		1	1	dmg-cold	150	237	486	swing2		25	25	abs-cold%		7	15	oskill	Arctic Blast	7	14																						0
 Templar's Might	366	100	1			8		82	74	uar	sacred armor		5	5000	cgrn	cgrn		invaaru				ac%		170	250	balance2		30	40	ac-miss		250	300	hp%		20	40	str		10	15	crush		10	15	skilltab	10	2	4	sock		2	4	oskill	Teleport	1	1														0
-Eschuta's temper	367	100	1			1		80	72	obc	eldritch orb		5	5000	cred							sor		3	3	cast2		40	40	extra-fire		10	20	extra-ltng		10	20	enr		20	30																														0
+Eschuta's temper	367	100	1			1		80	72	obc	eldritch orb		5	5000	cred	cred						sor		3	3	cast2		40	40	extra-fire		10	20	extra-ltng		10	20	enr		20	30																														0
 Firelizard's Talons	368	100	1			1		75	67	7lw	feral claws		5	5000								dmg%		200	270	swing2		15	15	skilltab	20	1	3	dmg-fire		236	480	res-fire		40	70	skill	Wake of Fire Sentry	1	2	skill	Inferno Sentry	1	2																						0
 Sandstorm Trek	369	100	1			1		72	64	uvb	scarabshell boots		5	5000								ac%		140	170	move2		50	50	balance2		50	50	hp/lvl	12			res-fire		40	70	res-pois		40	70	rep-dur	5			str		10	15	vit		10	15														0
-Marrowwalk	370	100	1			1		74	66	umb	boneweave boots		5	5000	dgry							ac%		170	200	move2		50	50	res-all		10	20	charged	Life Tap	30	12	regen-stam		50	50	regen-mana		50	50	nofreeze		1	1	str		10	20	dex		17	17	skill	Skeleton Mastery	2	4										0
+Marrowwalk	370	100	1			1		74	66	umb	boneweave boots		5	5000	dgry	dgry						ac%		170	200	move2		50	50	res-all		10	20	charged	Life Tap	30	12	regen-stam		50	50	regen-mana		50	50	nofreeze		1	1	str		10	20	dex		17	17	skill	Skeleton Mastery	2	4										0
 Heaven's Light	371	100	1			1		69	61	7sc	mighty scepter		5	5000	cblu	cblu						dmg%		250	300	swing2		20	20	reduce-ac		33	33	light		3	3	demon-heal		15	20	crush		33	33	sock		1	3	pal		2	3																		0
-Merman's Speed	372	100	1			1		25	30	cm1	charm	1	10	5000	drgn	dgrn						oskill	Teleport	1	1	move2		5	10																																										0
+Merman's Speed	372	100	1			1		25	30	cm1	charm	1	10	5000	cgrn	cgrn						oskill	Teleport	1	1	move2		5	10																																										0
 Arachnid Mesh	373	100	1			1		87	80	ulc	spiderweb sash		5	5000	blac	blac						ac%		90	120	cast2		20	20	charged	Venom	11	3	allskills		1	1	slow		10	10	mana%		5	5																										0
 Nosferatu's Coil	374	100	1			1		68	51	uvc	vampirefang belt		5	5000								str		15	15	manasteal		5	10	slow		10	10	lifesteal		5	10	swing2		10	10	light		-3	-3	res-all		10	15	ac%		100	150																		0
 Metalgrid	375	100	1			2		85	81	amu	amulet		5	5000		bwht						ac		300	350	res-all		25	35	att		400	450	hit-skill	IronGolem	5	30	hit-skill	Life Tap	5	10	balance2		10	20	manasteal		5	10																						0
@@ -388,7 +388,7 @@ Nord's Tenderizer	384	100	1			1		76	68	7cl	truncheon		3	5000				invclbu				dmg%	
 Earthshifter	385	100	1			1		77	69	7gm	thunder maul		3	5000								dmg%		250	300	hit-skill	Eruption	25	14	crush		33	33	swing2		10	10	charged	Volcano	30	14	skilltab	17	7	7	cast2		10	10																						0
 Wraithflight	386	100	1			1		84	76	7gl	ghost glaive		3	5000	dblu	dblu						dmg%		150	190	rep-quant	40			lifesteal		9	13	mana-kill		15	15	ethereal		1	1																														0
 Bonehew	387	100	1			1		72	64	7o7	ogre axe		3	5000	bwht	bwht						dmg%		270	320	swing2		30	30	charged	Corpse Explosion	30	14	hit-skill	Bone Spear	50	16	noheal		1	1	sock		2	2																										0
-Ondal's Wisdom	388	100	1			1		74	66	6cs	elder staff		3	5000				invcstu				cast2		45	45	enr		40	50	allskills		3	5	ac%		450	550	addxp		5	10	red-mag		5	8	res-all		25	35	mana%		10	20																		0
+Ondal's Wisdom	388	100	1			1		74	66	6cs	elder staff		3	5000				invcstu				cast2		60	80	enr		40	50	allskills		5	5	ac%		450	550	addxp		5	10	red-mag		5	8	res-all		35	50	mana%		20	30																		0
 The Reedeemer	389	100	1			1		80	72	7sc	mighty scepter		3	5000								dmg%		250	300	dmg-demon		200	250	pal		2	2	ease		-60	-60	skill	Redemption	2	4	skill	Holy Bolt	2	4	light		3	3	reduce-ac		33	33	dmg		60	120														0
 Headhunter's Glory	390	100	1			1		83	75	ush	troll nest		3	5000				invbshu				ac		320	420	ac-miss		300	350	res-all		30	40	sock		1	3	deadly		30	50	heal-kill		50	100	block		20	40	allskills		1	2	nofreeze		1	1	block2		20	30										0
 Steelrend	391	100	1			1		78	70	uhg	ogre gauntlets		3	5000								ac		170	210	str		30	50	dmg%		50	100	crush		20	30	swing2		20	30																														0
