@@ -3,35 +3,25 @@
     "id": 10902,
     "Key": "r16",
     "enUS": "Io Rune",
-    "zhTW": "符文：埃歐",
+    "zhTW": "符文：破",
     "deDE": "[fs]Io-Rune",
-    "esES": "Runa Io",
+    "esES": "[fs]la runa Io",
     "frFR": "[fs]Rune Io",
     "itIT": "[fs]Runa Io",
-    "koKR": "이오 룬",
-    "plPL": "Runa Io",
-    "esMX": "Runa Io",
-    "jaJP": "イオ・ルーン",
-    "ptBR": "Runa Io",
-    "ruRU": "Руна Ио",
-    "zhCN": "艾欧符文"
+    "koKR": "포 룬",
+    "plPL": "Runa Io"
   },
   {
     "id": 10903,
     "Key": "r16L",
     "enUS": "Io",
-    "zhTW": "埃歐",
+    "zhTW": "破",
     "deDE": "Io",
     "esES": "Io",
     "frFR": "Io",
     "itIT": "Io",
-    "koKR": "이오",
-    "plPL": "Io",
-    "esMX": "Io",
-    "jaJP": "イオ",
-    "ptBR": "Io",
-    "ruRU": "Ио",
-    "zhCN": "艾欧"
+    "koKR": "포",
+    "plPL": "Io"
   },
   {
     "id": 10904,
@@ -39,16 +29,11 @@
     "enUS": "Shael Rune",
     "zhTW": "符文：夏",
     "deDE": "[fs]Shael-Rune",
-    "esES": "Runa Shael",
+    "esES": "[fs]la runa Shael",
     "frFR": "[fs]Rune Shael",
     "itIT": "[fs]Runa Shael",
-    "koKR": "샤엘 룬",
-    "plPL": "Runa Shael",
-    "esMX": "Runa Shael",
-    "jaJP": "シャエル・ルーン",
-    "ptBR": "Runa Shael",
-    "ruRU": "Руна Шаэль",
-    "zhCN": "沙伊符文"
+    "koKR": "샤에 룬",
+    "plPL": "Runa Shael"
   },
   {
     "id": 10905,
@@ -59,13 +44,8 @@
     "esES": "Shael",
     "frFR": "Shael",
     "itIT": "Shael",
-    "koKR": "샤엘",
-    "plPL": "Shael",
-    "esMX": "Shael",
-    "jaJP": "シャエル",
-    "ptBR": "Shael",
-    "ruRU": "Шаэль",
-    "zhCN": "沙伊"
+    "koKR": "샤에",
+    "plPL": "Shael"
   },
   {
     "id": 10906,
@@ -73,16 +53,11 @@
     "enUS": "Jah Rune",
     "zhTW": "符文：喬",
     "deDE": "[fs]Jah-Rune",
-    "esES": "Runa Jah",
+    "esES": "[fs]la runa Jah",
     "frFR": "[fs]Rune Jah",
     "itIT": "[fs]Runa Jah",
-    "koKR": "자 룬",
-    "plPL": "Runa Jah",
-    "esMX": "Runa Jah",
-    "jaJP": "ジャー・ルーン",
-    "ptBR": "Runa Jah",
-    "ruRU": "Руна Джа",
-    "zhCN": "扎哈符文"
+    "koKR": "조 룬",
+    "plPL": "Runa Jah"
   },
   {
     "id": 10907,
@@ -93,30 +68,20 @@
     "esES": "Jah",
     "frFR": "Jah",
     "itIT": "Jah",
-    "koKR": "자",
-    "plPL": "Jah",
-    "esMX": "Jah",
-    "jaJP": "ジャー",
-    "ptBR": "Jah",
-    "ruRU": "Джа",
-    "zhCN": "扎哈"
+    "koKR": "조",
+    "plPL": "Jah"
   },
   {
     "id": 10910,
     "Key": "Runeword22",
     "enUS": "Delirium",
-    "zhTW": "精神錯亂",
+    "zhTW": "迪勒瑞姆",
     "deDE": "Delirium",
     "esES": "Delirio",
     "frFR": "Délire",
     "itIT": "Delirio",
-    "koKR": "착란",
-    "plPL": "Delirium",
-    "esMX": "Delirio",
-    "jaJP": "デリリアム",
-    "ptBR": "Delírios",
-    "ruRU": "Бред",
-    "zhCN": "迷狂"
+    "koKR": "대표위원",
+    "plPL": "Delirium"
   },
   {
     "id": 20440,
@@ -124,16 +89,11 @@
     "enUS": "Zod Rune",
     "zhTW": "符文：薩德",
     "deDE": "[fs]Zod-Rune",
-    "esES": "Runa Zod",
+    "esES": "[fs]la runa Zod",
     "frFR": "[fs]Rune Zod",
     "itIT": "[fs]Runa Zod",
     "koKR": "조드 룬",
-    "plPL": "Runa Zod",
-    "esMX": "Runa Zod",
-    "jaJP": "ゾッド・ルーン",
-    "ptBR": "Runa Zod",
-    "ruRU": "Руна Зод",
-    "zhCN": "佐德符文"
+    "plPL": "Runa Zod"
   },
   {
     "id": 20441,
@@ -141,16 +101,11 @@
     "enUS": "Cham Rune",
     "zhTW": "符文：查姆",
     "deDE": "[fs]Cham-Rune",
-    "esES": "Runa Cham",
+    "esES": "[fs]la runa Cham",
     "frFR": "[fs]Rune Cham",
     "itIT": "[fs]Runa Cham",
-    "koKR": "참 룬",
-    "plPL": "Runa Cham",
-    "esMX": "Runa Cham",
-    "jaJP": "チャム・ルーン",
-    "ptBR": "Runa Cham",
-    "ruRU": "Руна Чам",
-    "zhCN": "查姆符文"
+    "koKR": "차암 룬",
+    "plPL": "Runa Cham"
   },
   {
     "id": 20443,
@@ -158,16 +113,11 @@
     "enUS": "Ber Rune",
     "zhTW": "符文：貝",
     "deDE": "[fs]Ber-Rune",
-    "esES": "Runa Ber",
+    "esES": "[fs]la runa Ver",
     "frFR": "[fs]Rune Ber",
     "itIT": "[fs]Runa Ber",
     "koKR": "베르 룬",
-    "plPL": "Runa Ber",
-    "esMX": "Runa Ber",
-    "jaJP": "バー・ルーン",
-    "ptBR": "Runa Ber",
-    "ruRU": "Руна Бер",
-    "zhCN": "贝符文"
+    "plPL": "Runa Ber"
   },
   {
     "id": 20444,
@@ -175,16 +125,11 @@
     "enUS": "Sur Rune",
     "zhTW": "符文：瑟",
     "deDE": "[fs]Sur-Rune",
-    "esES": "Runa Sur",
+    "esES": "[fs]la runa Sur",
     "frFR": "[fs]Rune Sur",
     "itIT": "[fs]Runa Sur",
     "koKR": "수르 룬",
-    "plPL": "Runa Sur",
-    "esMX": "Runa Sur",
-    "jaJP": "サー・ルーン",
-    "ptBR": "Runa Sur",
-    "ruRU": "Руна Сур",
-    "zhCN": "瑟符文"
+    "plPL": "Runa Sur"
   },
   {
     "id": 20445,
@@ -192,16 +137,11 @@
     "enUS": "Lo Rune",
     "zhTW": "符文：羅",
     "deDE": "[fs]Lo-Rune",
-    "esES": "Runa Lo",
+    "esES": "[fs]la runa Lo",
     "frFR": "[fs]Rune Lo",
     "itIT": "[fs]Runa Lo",
     "koKR": "로 룬",
-    "plPL": "Runa Lo",
-    "esMX": "Runa Lo",
-    "jaJP": "ロー・ルーン",
-    "ptBR": "Runa Lo",
-    "ruRU": "Руна Ло",
-    "zhCN": "罗符文"
+    "plPL": "Runa Lo"
   },
   {
     "id": 20446,
@@ -209,16 +149,11 @@
     "enUS": "Ohm Rune",
     "zhTW": "符文：歐姆",
     "deDE": "[fs]Ohm-Rune",
-    "esES": "Runa Ohm",
+    "esES": "[fs]la runa Ohm",
     "frFR": "[fs]Rune Ohm",
     "itIT": "[fs]Runa Ohm",
     "koKR": "오움 룬",
-    "plPL": "Runa Ohm",
-    "esMX": "Runa Ohm",
-    "jaJP": "オーム・ルーン",
-    "ptBR": "Runa Ohm",
-    "ruRU": "Руна Ом",
-    "zhCN": "欧姆符文"
+    "plPL": "Runa Ohm"
   },
   {
     "id": 20447,
@@ -226,16 +161,11 @@
     "enUS": "Vex Rune",
     "zhTW": "符文：伐克斯",
     "deDE": "[fs]Vex-Rune",
-    "esES": "Runa Vex",
+    "esES": "[fs]la runa Vex",
     "frFR": "[fs]Rune Vex",
     "itIT": "[fs]Runa Vex",
     "koKR": "벡스 룬",
-    "plPL": "Runa Vex",
-    "esMX": "Runa Vex",
-    "jaJP": "ヴェックス・ルーン",
-    "ptBR": "Runa Vex",
-    "ruRU": "Руна Векс",
-    "zhCN": "伐克斯符文"
+    "plPL": "Runa Vex"
   },
   {
     "id": 20448,
@@ -243,16 +173,11 @@
     "enUS": "Gul Rune",
     "zhTW": "符文：古爾",
     "deDE": "[fs]Gul-Rune",
-    "esES": "Runa Gul",
+    "esES": "[fs]la runa Gul",
     "frFR": "[fs]Rune Gul",
     "itIT": "[fs]Runa Gul",
     "koKR": "굴 룬",
-    "plPL": "Runa Gul",
-    "esMX": "Runa Gul",
-    "jaJP": "ガル・ルーン",
-    "ptBR": "Runa Gul",
-    "ruRU": "Руна Гул",
-    "zhCN": "古尔符文"
+    "plPL": "Runa Gul"
   },
   {
     "id": 20449,
@@ -260,16 +185,11 @@
     "enUS": "Ist Rune",
     "zhTW": "符文：伊司特",
     "deDE": "[fs]Ist-Rune",
-    "esES": "Runa Ist",
+    "esES": "[fs]la runa Ist",
     "frFR": "[fs]Rune Ist",
     "itIT": "[fs]Runa Ist",
-    "koKR": "이스트 룬",
-    "plPL": "Runa Ist",
-    "esMX": "Runa Ist",
-    "jaJP": "イスト・ルーン",
-    "ptBR": "Runa Ist",
-    "ruRU": "Руна Ист",
-    "zhCN": "伊司特符文"
+    "koKR": "아이스트 룬",
+    "plPL": "Runa Ist"
   },
   {
     "id": 20450,
@@ -277,16 +197,11 @@
     "enUS": "Mal Rune",
     "zhTW": "符文：馬爾",
     "deDE": "[fs]Mal-Rune",
-    "esES": "Runa Mal",
+    "esES": "[fs]la runa Mal",
     "frFR": "[fs]Rune Mal",
     "itIT": "[fs]Runa Mal",
     "koKR": "말 룬",
-    "plPL": "Runa Mal",
-    "esMX": "Runa Mal",
-    "jaJP": "マル・ルーン",
-    "ptBR": "Runa Mal",
-    "ruRU": "Руна Мал",
-    "zhCN": "玛尔符文"
+    "plPL": "Runa Mal"
   },
   {
     "id": 20451,
@@ -294,16 +209,11 @@
     "enUS": "Um Rune",
     "zhTW": "符文：烏姆",
     "deDE": "[fs]Um-Rune",
-    "esES": "Runa Um",
+    "esES": "[fs]la runa Um",
     "frFR": "[fs]Rune Um",
     "itIT": "[fs]Runa Um",
     "koKR": "우움 룬",
-    "plPL": "Runa Um",
-    "esMX": "Runa Um",
-    "jaJP": "アム・ルーン",
-    "ptBR": "Runa Um",
-    "ruRU": "Руна Ум",
-    "zhCN": "乌姆符文"
+    "plPL": "Runa Um"
   },
   {
     "id": 20452,
@@ -311,16 +221,11 @@
     "enUS": "Pul Rune",
     "zhTW": "符文：普爾",
     "deDE": "[fs]Pul-Rune",
-    "esES": "Runa Pul",
+    "esES": "[fs]la runa Pul",
     "frFR": "[fs]Rune Pul",
     "itIT": "[fs]Runa Pul",
     "koKR": "풀 룬",
-    "plPL": "Runa Pul",
-    "esMX": "Runa Pul",
-    "jaJP": "プル・ルーン",
-    "ptBR": "Runa Pul",
-    "ruRU": "Руна Пул",
-    "zhCN": "普尔符文"
+    "plPL": "Runa Pul"
   },
   {
     "id": 20453,
@@ -328,16 +233,11 @@
     "enUS": "Lem Rune",
     "zhTW": "符文：藍姆",
     "deDE": "[fs]Lem-Rune",
-    "esES": "Runa Lem",
+    "esES": "[fs]la runa Lem",
     "frFR": "[fs]Rune Lem",
     "itIT": "[fs]Runa Lem",
     "koKR": "렘 룬",
-    "plPL": "Runa Lem",
-    "esMX": "Runa Lem",
-    "jaJP": "レム・ルーン",
-    "ptBR": "Runa Lem",
-    "ruRU": "Руна Лем",
-    "zhCN": "兰姆符文"
+    "plPL": "Runa Lem"
   },
   {
     "id": 20454,
@@ -345,16 +245,11 @@
     "enUS": "Fal Rune",
     "zhTW": "符文：法爾",
     "deDE": "[fs]Fal-Rune",
-    "esES": "Runa Fal",
+    "esES": "[fs]la runa Fal",
     "frFR": "[fs]Rune Fal",
     "itIT": "[fs]Runa Fal",
     "koKR": "팔 룬",
-    "plPL": "Runa Fal",
-    "esMX": "Runa Fal",
-    "jaJP": "ファル・ルーン",
-    "ptBR": "Runa Fal",
-    "ruRU": "Руна Фал",
-    "zhCN": "法尔符文"
+    "plPL": "Runa Fal"
   },
   {
     "id": 20455,
@@ -362,16 +257,11 @@
     "enUS": "Ko Rune",
     "zhTW": "符文：科",
     "deDE": "[fs]Ko-Rune",
-    "esES": "Runa Ko",
+    "esES": "[fs]la runa Ko",
     "frFR": "[fs]Rune Ko",
     "itIT": "[fs]Runa Ko",
     "koKR": "코 룬",
-    "plPL": "Runa Ko",
-    "esMX": "Runa Ko",
-    "jaJP": "コー・ルーン",
-    "ptBR": "Runa Ko",
-    "ruRU": "Руна Ко",
-    "zhCN": "科符文"
+    "plPL": "Runa Ko"
   },
   {
     "id": 20456,
@@ -379,16 +269,11 @@
     "enUS": "Lum Rune",
     "zhTW": "符文：盧姆",
     "deDE": "[fs]Lum-Rune",
-    "esES": "Runa Lum",
+    "esES": "[fs]la runa Lum",
     "frFR": "[fs]Rune Lum",
     "itIT": "[fs]Runa Lum",
     "koKR": "룸 룬",
-    "plPL": "Runa Lum",
-    "esMX": "Runa Lum",
-    "jaJP": "ラム・ルーン",
-    "ptBR": "Runa Lum",
-    "ruRU": "Руна Лум",
-    "zhCN": "卢姆符文"
+    "plPL": "Runa Lum"
   },
   {
     "id": 20458,
@@ -396,16 +281,11 @@
     "enUS": "Hel Rune",
     "zhTW": "符文：海爾",
     "deDE": "[fs]Hel-Rune",
-    "esES": "Runa Hel",
+    "esES": "[fs]la runa Hel",
     "frFR": "[fs]Rune Hel",
     "itIT": "[fs]Runa Hel",
     "koKR": "헬 룬",
-    "plPL": "Runa Hel",
-    "esMX": "Runa Hel",
-    "jaJP": "ヘル・ルーン",
-    "ptBR": "Runa Hel",
-    "ruRU": "Руна Хел",
-    "zhCN": "海尔符文"
+    "plPL": "Runa Hel"
   },
   {
     "id": 20459,
@@ -413,16 +293,11 @@
     "enUS": "Dol Rune",
     "zhTW": "符文：多爾",
     "deDE": "[fs]Dol-Rune",
-    "esES": "Runa Dol",
+    "esES": "[fs]la runa Dol",
     "frFR": "[fs]Rune Dol",
     "itIT": "[fs]Runa Dol",
     "koKR": "돌 룬",
-    "plPL": "Runa Dol",
-    "esMX": "Runa Dol",
-    "jaJP": "ドル・ルーン",
-    "ptBR": "Runa Dol",
-    "ruRU": "Руна Дол",
-    "zhCN": "多尔符文"
+    "plPL": "Runa Dol"
   },
   {
     "id": 20461,
@@ -430,16 +305,11 @@
     "enUS": "Sol Rune",
     "zhTW": "符文：索爾",
     "deDE": "[fs]Sol-Rune",
-    "esES": "Runa Sol",
+    "esES": "[fs]la runa Sol",
     "frFR": "[fs]Rune Sol",
     "itIT": "[fs]Runa Sol",
     "koKR": "솔 룬",
-    "plPL": "Runa Sol",
-    "esMX": "Runa Sol",
-    "jaJP": "ソル・ルーン",
-    "ptBR": "Runa Sol",
-    "ruRU": "Руна Сол",
-    "zhCN": "索尔符文"
+    "plPL": "Runa Sol"
   },
   {
     "id": 20462,
@@ -447,16 +317,11 @@
     "enUS": "Amn Rune",
     "zhTW": "符文：安姆",
     "deDE": "[fs]Amn-Rune",
-    "esES": "Runa Amn",
+    "esES": "[fs]la runa Amn",
     "frFR": "[fs]Rune Amn",
     "itIT": "[fs]Runa Amn",
     "koKR": "앰 룬",
-    "plPL": "Runa Amn",
-    "esMX": "Runa Amn",
-    "jaJP": "アムン・ルーン",
-    "ptBR": "Runa Amn",
-    "ruRU": "Руна Амн",
-    "zhCN": "安姆符文"
+    "plPL": "Runa Amn"
   },
   {
     "id": 20463,
@@ -464,16 +329,11 @@
     "enUS": "Thul Rune",
     "zhTW": "符文：書爾",
     "deDE": "[fs]Thul-Rune",
-    "esES": "Runa Thul",
+    "esES": "[fs]la runa Thul",
     "frFR": "[fs]Rune Thul",
     "itIT": "[fs]Runa Thul",
     "koKR": "주울 룬",
-    "plPL": "Runa Thul",
-    "esMX": "Runa Thul",
-    "jaJP": "スル・ルーン",
-    "ptBR": "Runa Thul",
-    "ruRU": "Руна Тул",
-    "zhCN": "图尔符文"
+    "plPL": "Runa Thul"
   },
   {
     "id": 20464,
@@ -481,16 +341,11 @@
     "enUS": "Ort Rune",
     "zhTW": "符文：歐特",
     "deDE": "[fs]Ort-Rune",
-    "esES": "Runa Ort",
+    "esES": "[fs]la runa Ort",
     "frFR": "[fs]Rune Ort",
     "itIT": "[fs]Runa Ort",
     "koKR": "오르트 룬",
-    "plPL": "Runa Ort",
-    "esMX": "Runa Ort",
-    "jaJP": "オルト・ルーン",
-    "ptBR": "Runa Ort",
-    "ruRU": "Руна Орт",
-    "zhCN": "欧特符文"
+    "plPL": "Runa Ort"
   },
   {
     "id": 20465,
@@ -498,16 +353,11 @@
     "enUS": "Ral Rune",
     "zhTW": "符文：拉爾",
     "deDE": "[fs]Ral-Rune",
-    "esES": "Runa Ral",
+    "esES": "[fs]la runa Ral",
     "frFR": "[fs]Rune Ral",
     "itIT": "[fs]Runa Ral",
     "koKR": "랄 룬",
-    "plPL": "Runa Ral",
-    "esMX": "Runa Ral",
-    "jaJP": "ラル・ルーン",
-    "ptBR": "Runa Ral",
-    "ruRU": "Руна Рал",
-    "zhCN": "拉尔符文"
+    "plPL": "Runa Ral"
   },
   {
     "id": 20466,
@@ -515,16 +365,11 @@
     "enUS": "Tal Rune",
     "zhTW": "符文：塔爾",
     "deDE": "[fs]Tal-Rune",
-    "esES": "Runa Tal",
+    "esES": "[fs]la runa Tal",
     "frFR": "[fs]Rune Tal",
     "itIT": "[fs]Runa Tal",
     "koKR": "탈 룬",
-    "plPL": "Runa Tal",
-    "esMX": "Runa Tal",
-    "jaJP": "タル・ルーン",
-    "ptBR": "Runa Tal",
-    "ruRU": "Руна Тал",
-    "zhCN": "塔尔符文"
+    "plPL": "Runa Tal"
   },
   {
     "id": 20467,
@@ -532,16 +377,11 @@
     "enUS": "Ith Rune",
     "zhTW": "符文：伊司",
     "deDE": "[fs]Ith-Rune",
-    "esES": "Runa Ith",
+    "esES": "[fs]la runa Ith",
     "frFR": "[fs]Rune Ith",
     "itIT": "[fs]Runa Ith",
     "koKR": "아이드 룬",
-    "plPL": "Runa Ith",
-    "esMX": "Runa Ith",
-    "jaJP": "イス・ルーン",
-    "ptBR": "Runa Ith",
-    "ruRU": "Руна Ит",
-    "zhCN": "伊司符文"
+    "plPL": "Runa Ith"
   },
   {
     "id": 20468,
@@ -549,16 +389,11 @@
     "enUS": "Eth Rune",
     "zhTW": "符文：愛斯",
     "deDE": "[fs]Eth-Rune",
-    "esES": "Runa Eth",
+    "esES": "[fs]la runa Eth",
     "frFR": "[fs]Rune Eth",
     "itIT": "[fs]Runa Eth",
     "koKR": "에드 룬",
-    "plPL": "Runa Eth",
-    "esMX": "Runa Eth",
-    "jaJP": "エス・ルーン",
-    "ptBR": "Runa Eth",
-    "ruRU": "Руна Эт",
-    "zhCN": "艾斯符文"
+    "plPL": "Runa Eth"
   },
   {
     "id": 20469,
@@ -566,16 +401,11 @@
     "enUS": "Nef Rune",
     "zhTW": "符文：那夫",
     "deDE": "[fs]Nef-Rune",
-    "esES": "Runa Nef",
+    "esES": "[fs]la runa Nef",
     "frFR": "[fs]Rune Nef",
     "itIT": "[fs]Runa Nef",
     "koKR": "네프 룬",
-    "plPL": "Runa Nef",
-    "esMX": "Runa Nef",
-    "jaJP": "ネフ・ルーン",
-    "ptBR": "Runa Nef",
-    "ruRU": "Руна Неф",
-    "zhCN": "奈夫符文"
+    "plPL": "Runa Nef"
   },
   {
     "id": 20470,
@@ -583,16 +413,11 @@
     "enUS": "Tir Rune",
     "zhTW": "符文：特爾",
     "deDE": "[fs]Tir-Rune",
-    "esES": "Runa Tir",
+    "esES": "[fs]la runa Tir",
     "frFR": "[fs]Rune Tir",
     "itIT": "[fs]Runa Tir",
     "koKR": "티르 룬",
-    "plPL": "Runa Tir",
-    "esMX": "Runa Tir",
-    "jaJP": "ティア・ルーン",
-    "ptBR": "Runa Tir",
-    "ruRU": "Руна Тир",
-    "zhCN": "提尔符文"
+    "plPL": "Runa Tir"
   },
   {
     "id": 20471,
@@ -600,16 +425,11 @@
     "enUS": "Eld Rune",
     "zhTW": "符文：艾德",
     "deDE": "[fs]Eld-Rune",
-    "esES": "Runa Eld",
+    "esES": "[fs]la runa Eld",
     "frFR": "[fs]Rune Eld",
     "itIT": "[fs]Runa Eld",
     "koKR": "엘드 룬",
-    "plPL": "Runa Eld",
-    "esMX": "Runa Eld",
-    "jaJP": "エルド・ルーン",
-    "ptBR": "Runa Eld",
-    "ruRU": "Руна Элд",
-    "zhCN": "艾德符文"
+    "plPL": "Runa Eld"
   },
   {
     "id": 20472,
@@ -617,16 +437,11 @@
     "enUS": "El Rune",
     "zhTW": "符文：艾爾",
     "deDE": "[fs]El-Rune",
-    "esES": "Runa El",
+    "esES": "[fs]la runa El ",
     "frFR": "[fs]Rune El",
     "itIT": "[fs]Runa El",
     "koKR": "엘 룬",
-    "plPL": "Runa El",
-    "esMX": "Runa El",
-    "jaJP": "エル・ルーン",
-    "ptBR": "Runa El",
-    "ruRU": "Руна Эль",
-    "zhCN": "艾尔符文"
+    "plPL": "Runa El"
   },
   {
     "id": 20473,
@@ -638,12 +453,7 @@
     "frFR": "Zod",
     "itIT": "Zod",
     "koKR": "조드",
-    "plPL": "Zod",
-    "esMX": "Zod",
-    "jaJP": "ゾッド",
-    "ptBR": "Zod",
-    "ruRU": "Зод",
-    "zhCN": "佐德"
+    "plPL": "Zod"
   },
   {
     "id": 20474,
@@ -654,13 +464,8 @@
     "esES": "Cham",
     "frFR": "Cham",
     "itIT": "Cham",
-    "koKR": "참",
-    "plPL": "Cham",
-    "esMX": "Cham",
-    "jaJP": "チャム",
-    "ptBR": "Cham",
-    "ruRU": "Чам",
-    "zhCN": "查姆"
+    "koKR": "차암",
+    "plPL": "Cham"
   },
   {
     "id": 20476,
@@ -672,12 +477,7 @@
     "frFR": "Ber",
     "itIT": "Ber",
     "koKR": "베르",
-    "plPL": "Ber",
-    "esMX": "Ber",
-    "jaJP": "バー",
-    "ptBR": "Ber",
-    "ruRU": "Бер",
-    "zhCN": "贝"
+    "plPL": "Ber"
   },
   {
     "id": 20477,
@@ -689,12 +489,7 @@
     "frFR": "Sur",
     "itIT": "Sur",
     "koKR": "수르",
-    "plPL": "Sur",
-    "esMX": "Sur",
-    "jaJP": "サー",
-    "ptBR": "Sur",
-    "ruRU": "Сур",
-    "zhCN": "瑟"
+    "plPL": "Sur"
   },
   {
     "id": 20478,
@@ -706,12 +501,7 @@
     "frFR": "Lo",
     "itIT": "Lo",
     "koKR": "로",
-    "plPL": "Lo",
-    "esMX": "Lo",
-    "jaJP": "ロー",
-    "ptBR": "Lo",
-    "ruRU": "Ло",
-    "zhCN": "罗"
+    "plPL": "Lo"
   },
   {
     "id": 20479,
@@ -723,12 +513,7 @@
     "frFR": "Ohm",
     "itIT": "Ohm",
     "koKR": "오움",
-    "plPL": "Ohm",
-    "esMX": "Ohm",
-    "jaJP": "オーム",
-    "ptBR": "Ohm",
-    "ruRU": "Ом",
-    "zhCN": "欧姆"
+    "plPL": "Ohm"
   },
   {
     "id": 20480,
@@ -740,12 +525,7 @@
     "frFR": "Vex",
     "itIT": "Vex",
     "koKR": "벡스",
-    "plPL": "Vex",
-    "esMX": "Vex",
-    "jaJP": "ヴェックス",
-    "ptBR": "Vex",
-    "ruRU": "Векс",
-    "zhCN": "伐克斯"
+    "plPL": "Vex"
   },
   {
     "id": 20481,
@@ -757,12 +537,7 @@
     "frFR": "Gul",
     "itIT": "Gul",
     "koKR": "굴",
-    "plPL": "Gul",
-    "esMX": "Gul",
-    "jaJP": "ガル",
-    "ptBR": "Gul",
-    "ruRU": "Гул",
-    "zhCN": "古尔"
+    "plPL": "Gul"
   },
   {
     "id": 20482,
@@ -773,13 +548,8 @@
     "esES": "Ist",
     "frFR": "Ist",
     "itIT": "Ist",
-    "koKR": "이스트",
-    "plPL": "Ist",
-    "esMX": "Ist",
-    "jaJP": "イスト",
-    "ptBR": "Ist",
-    "ruRU": "Ист",
-    "zhCN": "伊司特"
+    "koKR": "아이스트",
+    "plPL": "Ist"
   },
   {
     "id": 20483,
@@ -791,12 +561,7 @@
     "frFR": "Mal",
     "itIT": "Mal",
     "koKR": "말",
-    "plPL": "Mal",
-    "esMX": "Mal",
-    "jaJP": "マル",
-    "ptBR": "Mal",
-    "ruRU": "Мал",
-    "zhCN": "玛尔"
+    "plPL": "Mal"
   },
   {
     "id": 20484,
@@ -808,12 +573,7 @@
     "frFR": "Um",
     "itIT": "Um",
     "koKR": "우움",
-    "plPL": "Um",
-    "esMX": "Um",
-    "jaJP": "アム",
-    "ptBR": "Um",
-    "ruRU": "Ум",
-    "zhCN": "乌姆"
+    "plPL": "Um"
   },
   {
     "id": 20485,
@@ -825,12 +585,7 @@
     "frFR": "Pul",
     "itIT": "Pul",
     "koKR": "풀",
-    "plPL": "Pul",
-    "esMX": "Pul",
-    "jaJP": "プル",
-    "ptBR": "Pul",
-    "ruRU": "Пул",
-    "zhCN": "普尔"
+    "plPL": "Pul"
   },
   {
     "id": 20486,
@@ -841,13 +596,8 @@
     "esES": "Lem",
     "frFR": "Lem",
     "itIT": "Lem",
-    "koKR": "렘",
-    "plPL": "Lem",
-    "esMX": "Lem",
-    "jaJP": "レム",
-    "ptBR": "Lem",
-    "ruRU": "Лем",
-    "zhCN": "兰姆"
+    "koKR": "램",
+    "plPL": "Lem"
   },
   {
     "id": 20487,
@@ -859,12 +609,7 @@
     "frFR": "Fal",
     "itIT": "Fal",
     "koKR": "팔",
-    "plPL": "Fal",
-    "esMX": "Fal",
-    "jaJP": "ファル",
-    "ptBR": "Fal",
-    "ruRU": "Фал",
-    "zhCN": "法尔"
+    "plPL": "Fal"
   },
   {
     "id": 20488,
@@ -876,12 +621,7 @@
     "frFR": "Ko",
     "itIT": "Ko",
     "koKR": "코",
-    "plPL": "Ko",
-    "esMX": "Ko",
-    "jaJP": "コー",
-    "ptBR": "Ko",
-    "ruRU": "Ко",
-    "zhCN": "科"
+    "plPL": "Ko"
   },
   {
     "id": 20489,
@@ -893,12 +633,7 @@
     "frFR": "Lum",
     "itIT": "Lum",
     "koKR": "룸",
-    "plPL": "Lum",
-    "esMX": "Lum",
-    "jaJP": "ラム",
-    "ptBR": "Lum",
-    "ruRU": "Лум",
-    "zhCN": "卢姆"
+    "plPL": "Lum"
   },
   {
     "id": 20491,
@@ -910,12 +645,7 @@
     "frFR": "Hel",
     "itIT": "Hel",
     "koKR": "헬",
-    "plPL": "Hel",
-    "esMX": "Hel",
-    "jaJP": "ヘル",
-    "ptBR": "Hel",
-    "ruRU": "Хел",
-    "zhCN": "海尔"
+    "plPL": "Hel"
   },
   {
     "id": 20492,
@@ -927,12 +657,7 @@
     "frFR": "Dol",
     "itIT": "Dol",
     "koKR": "돌",
-    "plPL": "Dol",
-    "esMX": "Dol",
-    "jaJP": "ドル",
-    "ptBR": "Dol",
-    "ruRU": "Дол",
-    "zhCN": "多尔"
+    "plPL": "Dol"
   },
   {
     "id": 20494,
@@ -944,12 +669,7 @@
     "frFR": "Sol",
     "itIT": "Sol",
     "koKR": "솔",
-    "plPL": "Sol",
-    "esMX": "Sol",
-    "jaJP": "ソル",
-    "ptBR": "Sol",
-    "ruRU": "Сол",
-    "zhCN": "索尔"
+    "plPL": "Sol"
   },
   {
     "id": 20495,
@@ -961,12 +681,7 @@
     "frFR": "Amn",
     "itIT": "Amn",
     "koKR": "앰",
-    "plPL": "Amn",
-    "esMX": "Amn",
-    "jaJP": "アムン",
-    "ptBR": "Amn",
-    "ruRU": "Амн",
-    "zhCN": "安姆"
+    "plPL": "Amn"
   },
   {
     "id": 20496,
@@ -978,12 +693,7 @@
     "frFR": "Thul",
     "itIT": "Thul",
     "koKR": "주울",
-    "plPL": "Thul",
-    "esMX": "Thul",
-    "jaJP": "スル",
-    "ptBR": "Thul",
-    "ruRU": "Тул",
-    "zhCN": "图尔"
+    "plPL": "Thul"
   },
   {
     "id": 20497,
@@ -995,12 +705,7 @@
     "frFR": "Ort",
     "itIT": "Ort",
     "koKR": "오르트",
-    "plPL": "Ort",
-    "esMX": "Ort",
-    "jaJP": "オルト",
-    "ptBR": "Ort",
-    "ruRU": "Орт",
-    "zhCN": "欧特"
+    "plPL": "Ort"
   },
   {
     "id": 20498,
@@ -1012,12 +717,7 @@
     "frFR": "Ral",
     "itIT": "Ral",
     "koKR": "랄",
-    "plPL": "Ral",
-    "esMX": "Ral",
-    "jaJP": "ラル",
-    "ptBR": "Ral",
-    "ruRU": "Рал",
-    "zhCN": "拉尔"
+    "plPL": "Ral"
   },
   {
     "id": 20499,
@@ -1029,12 +729,7 @@
     "frFR": "Tal",
     "itIT": "Tal",
     "koKR": "탈",
-    "plPL": "Tal",
-    "esMX": "Tal",
-    "jaJP": "タル",
-    "ptBR": "Tal",
-    "ruRU": "Тал",
-    "zhCN": "塔尔"
+    "plPL": "Tal"
   },
   {
     "id": 20500,
@@ -1046,12 +741,7 @@
     "frFR": "Ith",
     "itIT": "Ith",
     "koKR": "아이드",
-    "plPL": "Ith",
-    "esMX": "Ith",
-    "jaJP": "イス",
-    "ptBR": "Ith",
-    "ruRU": "Ит",
-    "zhCN": "伊司"
+    "plPL": "Ith"
   },
   {
     "id": 20501,
@@ -1063,12 +753,7 @@
     "frFR": "Eth",
     "itIT": "Eth",
     "koKR": "에드",
-    "plPL": "Eth",
-    "esMX": "Eth",
-    "jaJP": "エス",
-    "ptBR": "Eth",
-    "ruRU": "Эт",
-    "zhCN": "艾斯"
+    "plPL": "Eth"
   },
   {
     "id": 20502,
@@ -1080,12 +765,7 @@
     "frFR": "Nef",
     "itIT": "Nef",
     "koKR": "네프",
-    "plPL": "Nef",
-    "esMX": "Nef",
-    "jaJP": "ネフ",
-    "ptBR": "Nef",
-    "ruRU": "Неф",
-    "zhCN": "奈夫"
+    "plPL": "Nef"
   },
   {
     "id": 20503,
@@ -1097,12 +777,7 @@
     "frFR": "Tir",
     "itIT": "Tir",
     "koKR": "티르",
-    "plPL": "Tir",
-    "esMX": "Tir",
-    "jaJP": "ティア",
-    "ptBR": "Tir",
-    "ruRU": "Тир",
-    "zhCN": "提尔"
+    "plPL": "Tir"
   },
   {
     "id": 20504,
@@ -1114,12 +789,7 @@
     "frFR": "Eld",
     "itIT": "Eld",
     "koKR": "엘드",
-    "plPL": "Eld",
-    "esMX": "Eld",
-    "jaJP": "エルド",
-    "ptBR": "Eld",
-    "ruRU": "Элд",
-    "zhCN": "艾德"
+    "plPL": "Eld"
   },
   {
     "id": 20505,
@@ -1131,46 +801,31 @@
     "frFR": "El",
     "itIT": "El",
     "koKR": "엘",
-    "plPL": "El",
-    "esMX": "El",
-    "jaJP": "エル",
-    "ptBR": "El",
-    "ruRU": "Эль",
-    "zhCN": "艾尔"
+    "plPL": "El"
   },
   {
     "id": 20506,
     "Key": "RuneQuote",
     "enUS": "'",
-    "zhTW": "'",
+    "zhTW": "",
     "deDE": "'",
     "esES": "'",
-    "frFR": "",
+    "frFR": "'",
     "itIT": "'",
     "koKR": "'",
-    "plPL": "'",
-    "esMX": "'",
-    "jaJP": "'",
-    "ptBR": "\"",
-    "ruRU": "'",
-    "zhCN": "'"
+    "plPL": "'"
   },
   {
     "id": 20507,
     "Key": "Runeword1",
     "enUS": "Ancients' Pledge",
-    "zhTW": "先祖之契",
+    "zhTW": "古代人的契約",
     "deDE": "Schwur der Urahnen",
-    "esES": "Promesa de los Antiguos",
-    "frFR": "Anathème des Anciens",
+    "esES": "Promesa de los ancianos",
+    "frFR": "Pacte des Anciens",
     "itIT": "Pegno degli Antichi",
     "koKR": "고대인의 서약",
-    "plPL": "Przysięga Starożytnych",
-    "esMX": "Juramento de los ancestros",
-    "jaJP": "古の民の誓約",
-    "ptBR": "Promessa dos Ancestrais",
-    "ruRU": "Клятва Древних",
-    "zhCN": "先祖之誓"
+    "plPL": "Przysięga Starożytnych"
   },
   {
     "id": 20508,
@@ -1181,13 +836,8 @@
     "esES": "Armagedón",
     "frFR": "Armageddon",
     "itIT": "Armageddon",
-    "koKR": "대전쟁",
-    "plPL": "Armagedon",
-    "esMX": "Armagedón",
-    "jaJP": "天変地異",
-    "ptBR": "Armagedom",
-    "ruRU": "Армагеддон",
-    "zhCN": "末日"
+    "koKR": "아마게돈",
+    "plPL": "Armageddon"
   },
   {
     "id": 20509,
@@ -1199,12 +849,7 @@
     "frFR": "Autorité",
     "itIT": "Autorità",
     "koKR": "권위",
-    "plPL": "Władza",
-    "esMX": "Autoridad",
-    "jaJP": "権威",
-    "ptBR": "Autoridade",
-    "ruRU": "Власть",
-    "zhCN": "权威"
+    "plPL": "Władza"
   },
   {
     "id": 20510,
@@ -1216,12 +861,7 @@
     "frFR": "Bête",
     "itIT": "Bestia",
     "koKR": "야수",
-    "plPL": "Bestia",
-    "esMX": "Bestia",
-    "jaJP": "獣",
-    "ptBR": "Fera",
-    "ruRU": "Зверь",
-    "zhCN": "野兽"
+    "plPL": "Bestia"
   },
   {
     "id": 20511,
@@ -1232,98 +872,68 @@
     "esES": "Belleza",
     "frFR": "Beauté",
     "itIT": "Bellezza",
-    "koKR": "아름다움",
-    "plPL": "Piękno",
-    "esMX": "Belleza",
-    "jaJP": "美",
-    "ptBR": "Beleza",
-    "ruRU": "Красота",
-    "zhCN": "美丽"
+    "koKR": "미",
+    "plPL": "Piękno"
   },
   {
     "id": 20512,
     "Key": "Runeword6",
     "enUS": "Black",
-    "zhTW": "黑錘",
+    "zhTW": "黑色",
     "deDE": "Schwärze",
-    "esES": "Negrura",
-    "frFR": "Noir",
-    "itIT": "Nero",
-    "koKR": "어둠",
-    "plPL": "Czerń",
-    "esMX": "Opaco",
-    "jaJP": "黒",
-    "ptBR": "Ébano",
-    "ruRU": "Мрак",
-    "zhCN": "黑色"
+    "esES": "Negro",
+    "frFR": "Blanc",
+    "itIT": "Nera",
+    "koKR": "블랙",
+    "plPL": "Czerń"
   },
   {
     "id": 20513,
     "Key": "Runeword7",
     "enUS": "Blood",
-    "zhTW": "鮮血",
+    "zhTW": "血腥",
     "deDE": "Blut",
     "esES": "Sangre",
-    "frFR": "Sang",
+    "frFR": "Boucher",
     "itIT": "Sangue",
-    "koKR": "피",
-    "plPL": "Krew",
-    "esMX": "Sangre",
-    "jaJP": "血",
-    "ptBR": "Sangue",
-    "ruRU": "Кровь",
-    "zhCN": "鲜血"
+    "koKR": "블러드",
+    "plPL": "Krew"
   },
   {
     "id": 20514,
     "Key": "Runeword8",
     "enUS": "Bone",
-    "zhTW": "骸骨",
+    "zhTW": "白骨",
     "deDE": "Knochen",
     "esES": "Hueso",
-    "frFR": "Os",
-    "itIT": "Ossa",
-    "koKR": "뼈",
-    "plPL": "Kość",
-    "esMX": "Hueso",
-    "jaJP": "骨",
-    "ptBR": "Osso",
-    "ruRU": "Кость",
-    "zhCN": "白骨"
+    "frFR": "Blessure",
+    "itIT": "Osso",
+    "koKR": "본",
+    "plPL": "Kość"
   },
   {
     "id": 20515,
     "Key": "Runeword9",
     "enUS": "Bramble",
-    "zhTW": "刺藤",
+    "zhTW": "野薔薇",
     "deDE": "Dornen",
     "esES": "Zarza",
     "frFR": "Barbelé",
     "itIT": "Roveto",
-    "koKR": "찔레",
-    "plPL": "Kolec",
-    "esMX": "Zarza",
-    "jaJP": "茨",
-    "ptBR": "Espinho",
-    "ruRU": "Терновник",
-    "zhCN": "荆棘"
+    "koKR": "검은딸기",
+    "plPL": "Kolec"
   },
   {
     "id": 20516,
     "Key": "Runeword10",
     "enUS": "Brand",
-    "zhTW": "烙印",
+    "zhTW": "品牌",
     "deDE": "Brand",
     "esES": "Tizón",
-    "frFR": "Balafre",
-    "itIT": "Marchio",
-    "koKR": "낙인",
-    "plPL": "Piętno",
-    "esMX": "Marca",
-    "jaJP": "烙印",
-    "ptBR": "Marca",
-    "ruRU": "Тавро",
-    "zhCN": "烙印"
+    "frFR": "Barbe",
+    "itIT": "Tizzone",
+    "koKR": "인두",
+    "plPL": "Marka"
   },
   {
     "id": 20517,
@@ -1332,32 +942,22 @@
     "zhTW": "死亡呼吸",
     "deDE": "Odem der Sterbenden",
     "esES": "Aliento de los muertos",
-    "frFR": "Souffle des mourants",
+    "frFR": "Bagne",
     "itIT": "Ultimo Respiro",
-    "koKR": "죽어가는 자의 숨결",
-    "plPL": "Ostatni Oddech",
-    "esMX": "Aliento de los moribundos",
-    "jaJP": "死の吐息",
-    "ptBR": "Sopro da Morbidez",
-    "ruRU": "Вздох умирающего",
-    "zhCN": "濒死之息"
+    "koKR": "죽음의 숨결",
+    "plPL": "Ostatni oddech"
   },
   {
     "id": 20518,
     "Key": "Runeword12",
     "enUS": "Broken Promise",
-    "zhTW": "破碎誓言",
+    "zhTW": "破碎的誓言",
     "deDE": "Gebrochenes Versprechen",
     "esES": "Promesa rota",
-    "frFR": "Promesse rompue",
+    "frFR": "Baîllon",
     "itIT": "Promessa Spezzata",
     "koKR": "깨어진 약속",
-    "plPL": "Złamana Obietnica",
-    "esMX": "Promesa rota",
-    "jaJP": "背約",
-    "ptBR": "Promessa Quebrada",
-    "ruRU": "Нарушенный обет",
-    "zhCN": "破碎誓言"
+    "plPL": "Złamana obietnica"
   },
   {
     "id": 20519,
@@ -1366,15 +966,10 @@
     "zhTW": "戰爭召喚",
     "deDE": "Ruf zu den Waffen",
     "esES": "Llamada a las armas",
-    "frFR": "Cri de ralliement",
-    "itIT": "Chiamata alle Armi",
-    "koKR": "소집",
-    "plPL": "Wezwanie do Broni",
-    "esMX": "Llamado a las armas",
-    "jaJP": "召集",
-    "ptBR": "Chamado às Armas",
-    "ruRU": "Призыв к оружию",
-    "zhCN": "战争召唤"
+    "frFR": "Cicatrice",
+    "itIT": "Chiamata alle armi",
+    "koKR": "콜 투 암스",
+    "plPL": "Wezwanie do broni"
   },
   {
     "id": 20520,
@@ -1383,15 +978,10 @@
     "zhTW": "榮耀之鍊",
     "deDE": "Ketten der Ehre",
     "esES": "Cadenas de honor",
-    "frFR": "Chaînes de l’honneur",
+    "frFR": "Chaînes",
     "itIT": "Catene dell'Onore",
     "koKR": "명예의 굴레",
-    "plPL": "Okowy Honoru",
-    "esMX": "Cadenas de honor",
-    "jaJP": "名誉の連鎖",
-    "ptBR": "Correntes da Honra",
-    "ruRU": "Цепи чести",
-    "zhCN": "荣耀之链"
+    "plPL": "Okowa Grozy"
   },
   {
     "id": 20521,
@@ -1401,31 +991,21 @@
     "deDE": "Zufall",
     "esES": "Casualidad",
     "frFR": "Chance",
-    "itIT": "Probabilità",
+    "itIT": "Possibilità",
     "koKR": "기회",
-    "plPL": "Szansa",
-    "esMX": "Azar",
-    "jaJP": "好機",
-    "ptBR": "Chance",
-    "ruRU": "Шанс",
-    "zhCN": "机遇"
+    "plPL": "Szansa"
   },
   {
     "id": 20522,
     "Key": "Runeword16",
     "enUS": "Chaos",
-    "zhTW": "混沌",
+    "zhTW": "沌頓",
     "deDE": "Chaos",
     "esES": "Caos",
     "frFR": "Chaos",
     "itIT": "Caos",
     "koKR": "혼돈",
-    "plPL": "Chaos",
-    "esMX": "Caos",
-    "jaJP": "混沌",
-    "ptBR": "Caos",
-    "ruRU": "Хаос",
-    "zhCN": "混沌"
+    "plPL": "Chaos"
   },
   {
     "id": 20523,
@@ -1433,16 +1013,11 @@
     "enUS": "Crescent Moon",
     "zhTW": "新月",
     "deDE": "Mondsichel",
-    "esES": "Luna creciente",
+    "esES": "luna creciente",
     "frFR": "Croissant de lune",
     "itIT": "Falce di Luna",
     "koKR": "초승달",
-    "plPL": "Sierp Księżyca",
-    "esMX": "Luna creciente",
-    "jaJP": "三日月",
-    "ptBR": "Lua Crescente",
-    "ruRU": "Полумесяц",
-    "zhCN": "新月"
+    "plPL": "Sierp Księżyca"
   },
   {
     "id": 20524,
@@ -1451,32 +1026,22 @@
     "zhTW": "黑暗",
     "deDE": "Dunkelheit",
     "esES": "Oscuridad",
-    "frFR": "Ténèbres",
+    "frFR": "Donjon",
     "itIT": "Oscurità",
-    "koKR": "암흑",
-    "plPL": "Ciemność",
-    "esMX": "Oscuridad",
-    "jaJP": "暗闇",
-    "ptBR": "Escuridão",
-    "ruRU": "Тьма",
-    "zhCN": "黑暗"
+    "koKR": "어둠",
+    "plPL": "Ciemność"
   },
   {
     "id": 20525,
     "Key": "Runeword19",
     "enUS": "Daylight",
-    "zhTW": "白晝",
+    "zhTW": "白天",
     "deDE": "Tageslicht",
     "esES": "Luz",
-    "frFR": "Divine lumière",
+    "frFR": "Diablotin",
     "itIT": "Luce del Giorno",
-    "koKR": "햇빛",
-    "plPL": "Światło Dnia",
-    "esMX": "Luz del día",
-    "jaJP": "夜明け",
-    "ptBR": "Luz do Dia",
-    "ruRU": "Ясный день",
-    "zhCN": "白昼"
+    "koKR": "낮",
+    "plPL": "Światło dnia"
   },
   {
     "id": 20526,
@@ -1485,15 +1050,10 @@
     "zhTW": "死神",
     "deDE": "Tod",
     "esES": "Muerte",
-    "frFR": "Décès",
+    "frFR": "Dévotion",
     "itIT": "Morte",
     "koKR": "죽음",
-    "plPL": "Śmierć",
-    "esMX": "Muerte",
-    "jaJP": "死",
-    "ptBR": "Morte",
-    "ruRU": "Смерть",
-    "zhCN": "死亡"
+    "plPL": "Śmierć"
   },
   {
     "id": 20527,
@@ -1501,16 +1061,11 @@
     "enUS": "Deception",
     "zhTW": "欺暪",
     "deDE": "Täuschung",
-    "esES": "Engaño",
-    "frFR": "Duperie",
+    "esES": "Engaño ",
+    "frFR": "Déception",
     "itIT": "Inganno",
-    "koKR": "기만",
-    "plPL": "Podstęp",
-    "esMX": "Decepción",
-    "jaJP": "欺瞞",
-    "ptBR": "Engano",
-    "ruRU": "Обман",
-    "zhCN": "欺骗"
+    "koKR": "속임수",
+    "plPL": "Podstęp"
   },
   {
     "id": 20529,
@@ -1522,29 +1077,19 @@
     "frFR": "Désir",
     "itIT": "Desiderio",
     "koKR": "욕망",
-    "plPL": "Pożądanie",
-    "esMX": "Deseo",
-    "jaJP": "欲望",
-    "ptBR": "Desejo",
-    "ruRU": "Желание",
-    "zhCN": "欲望"
+    "plPL": "Pożądanie"
   },
   {
     "id": 20530,
     "Key": "Runeword24",
     "enUS": "Despair",
-    "zhTW": "絕望",
+    "zhTW": "失望",
     "deDE": "Verzweiflung",
     "esES": "Desesperación",
     "frFR": "Désespoir",
-    "itIT": "Disperazione",
-    "koKR": "절망",
-    "plPL": "Rozpacz",
-    "esMX": "Desesperación",
-    "jaJP": "絶望",
-    "ptBR": "Desespero",
-    "ruRU": "Отчаяние",
-    "zhCN": "绝望"
+    "itIT": "Scomparsa",
+    "koKR": "실망",
+    "plPL": "Rozpacz"
   },
   {
     "id": 20531,
@@ -1556,12 +1101,7 @@
     "frFR": "Destruction",
     "itIT": "Distruzione",
     "koKR": "파괴",
-    "plPL": "Zniszczenie",
-    "esMX": "Destrucción",
-    "jaJP": "破壊",
-    "ptBR": "Destruição",
-    "ruRU": "Разрушение",
-    "zhCN": "毁灭"
+    "plPL": "Zniszczenie"
   },
   {
     "id": 20532,
@@ -1571,14 +1111,9 @@
     "deDE": "Verdammnis",
     "esES": "Fatalidad",
     "frFR": "Dévastation",
-    "itIT": "Rovina",
+    "itIT": "Destino",
     "koKR": "파멸",
-    "plPL": "Zagłada",
-    "esMX": "Calamidad",
-    "jaJP": "破滅",
-    "ptBR": "Perdição",
-    "ruRU": "Гибель",
-    "zhCN": "厄运"
+    "plPL": "Zagłada"
   },
   {
     "id": 20533,
@@ -1588,14 +1123,9 @@
     "deDE": "Drachen",
     "esES": "Dragón",
     "frFR": "Dragon",
-    "itIT": "Drago",
-    "koKR": "용",
-    "plPL": "Smok",
-    "esMX": "Dragón",
-    "jaJP": "ドラゴン",
-    "ptBR": "Dragão",
-    "ruRU": "Дракон",
-    "zhCN": "巨龙"
+    "itIT": "Dragone",
+    "koKR": "드레곤",
+    "plPL": "Smok"
   },
   {
     "id": 20534,
@@ -1603,16 +1133,11 @@
     "enUS": "Dread",
     "zhTW": "恐懼",
     "deDE": "Schrecken",
-    "esES": "Pavor",
-    "frFR": "Défiance",
+    "esES": "Terror",
+    "frFR": "Devoir",
     "itIT": "Terrore",
-    "koKR": "두려움",
-    "plPL": "Strach",
-    "esMX": "Temor",
-    "jaJP": "戦慄",
-    "ptBR": "Pavor",
-    "ruRU": "Ужас",
-    "zhCN": "惊惧"
+    "koKR": "근심",
+    "plPL": "Strach"
   },
   {
     "id": 20535,
@@ -1621,15 +1146,10 @@
     "zhTW": "夢境",
     "deDE": "Traum",
     "esES": "Sueño",
-    "frFR": "Rêve",
+    "frFR": "Dyptique",
     "itIT": "Sogno",
     "koKR": "꿈",
-    "plPL": "Sen",
-    "esMX": "Sueño",
-    "jaJP": "夢",
-    "ptBR": "Sonho",
-    "ruRU": "Видение",
-    "zhCN": "梦境"
+    "plPL": "Sen"
   },
   {
     "id": 20536,
@@ -1638,15 +1158,10 @@
     "zhTW": "強制",
     "deDE": "Nötigung",
     "esES": "Coacción",
-    "frFR": "Domination",
-    "itIT": "Coercizione",
+    "frFR": "Duel",
+    "itIT": "Detenzione",
     "koKR": "협박",
-    "plPL": "Przymus",
-    "esMX": "Coerción",
-    "jaJP": "威圧",
-    "ptBR": "Coerção",
-    "ruRU": "Принуждение",
-    "zhCN": "强压"
+    "plPL": "Przymus"
   },
   {
     "id": 20537,
@@ -1655,15 +1170,10 @@
     "zhTW": "邊緣",
     "deDE": "Schneide",
     "esES": "Filo",
-    "frFR": "Arête",
+    "frFR": "Evocation",
     "itIT": "Lama",
     "koKR": "모서리",
-    "plPL": "Ostrze",
-    "esMX": "Filo",
-    "jaJP": "刃",
-    "ptBR": "Gume",
-    "ruRU": "Острие",
-    "zhCN": "锐锋"
+    "plPL": "Ostrze"
   },
   {
     "id": 20538,
@@ -1674,13 +1184,8 @@
     "esES": "Júbilo",
     "frFR": "Effusion",
     "itIT": "Esultanza",
-    "koKR": "득의",
-    "plPL": "Radość",
-    "esMX": "Euforia",
-    "jaJP": "高揚",
-    "ptBR": "Euforia",
-    "ruRU": "Воодушевление",
-    "zhCN": "欢欣"
+    "koKR": "흔쾌한 기분",
+    "plPL": "Wesołość"
   },
   {
     "id": 20539,
@@ -1689,15 +1194,10 @@
     "zhTW": "謎團",
     "deDE": "Rätsel",
     "esES": "Enigma",
-    "frFR": "Énigme",
+    "frFR": "Enigme",
     "itIT": "Enigma",
     "koKR": "수수께끼",
-    "plPL": "Enigma",
-    "esMX": "Enigma",
-    "jaJP": "不知",
-    "ptBR": "Enigma",
-    "ruRU": "Тайна",
-    "zhCN": "谜团"
+    "plPL": "Enigma"
   },
   {
     "id": 20540,
@@ -1706,15 +1206,10 @@
     "zhTW": "教化",
     "deDE": "Erleuchtung",
     "esES": "Ilustración",
-    "frFR": "Éclaircissement",
+    "frFR": "Eclaircissement",
     "itIT": "Illuminazione",
-    "koKR": "깨우침",
-    "plPL": "Oświecenie",
-    "esMX": "Iluminación",
-    "jaJP": "悟り",
-    "ptBR": "Iluminação",
-    "ruRU": "Просветление",
-    "zhCN": "启迪"
+    "koKR": "계몽",
+    "plPL": "Oświecenie"
   },
   {
     "id": 20541,
@@ -1725,13 +1220,8 @@
     "esES": "Envidia",
     "frFR": "Envie",
     "itIT": "Invidia",
-    "koKR": "시기",
-    "plPL": "Zawiść",
-    "esMX": "Envidia",
-    "jaJP": "羨望",
-    "ptBR": "Inveja",
-    "ruRU": "Зависть",
-    "zhCN": "羡慕"
+    "koKR": "시샘",
+    "plPL": "Zawiść"
   },
   {
     "id": 20542,
@@ -1740,15 +1230,10 @@
     "zhTW": "永恆",
     "deDE": "Ewigkeit",
     "esES": "Eternidad",
-    "frFR": "Éternité",
+    "frFR": "Eternité",
     "itIT": "Eternità",
-    "koKR": "영원",
-    "plPL": "Wieczność",
-    "esMX": "Eternidad",
-    "jaJP": "永遠",
-    "ptBR": "Eternidade",
-    "ruRU": "Вечность",
-    "zhCN": "永恒"
+    "koKR": "불멸",
+    "plPL": "Wieczność"
   },
   {
     "id": 20543,
@@ -1759,13 +1244,8 @@
     "esES": "Exilio",
     "frFR": "Exil",
     "itIT": "Esilio",
-    "koKR": "추방",
-    "plPL": "Wygnanie",
-    "esMX": "Exilio",
-    "jaJP": "追放",
-    "ptBR": "Exílio",
-    "ruRU": "Изгнание",
-    "zhCN": "流放"
+    "koKR": "망명",
+    "plPL": "Wygnanie"
   },
   {
     "id": 20544,
@@ -1776,13 +1256,8 @@
     "esES": "Fe",
     "frFR": "Foi",
     "itIT": "Fede",
-    "koKR": "신념",
-    "plPL": "Wiara",
-    "esMX": "Fe",
-    "jaJP": "信念",
-    "ptBR": "Fé",
-    "ruRU": "Вера",
-    "zhCN": "信念"
+    "koKR": "신뢰",
+    "plPL": "Wiara"
   },
   {
     "id": 20545,
@@ -1792,31 +1267,21 @@
     "deDE": "Hungersnot",
     "esES": "Hambruna",
     "frFR": "Famine",
-    "itIT": "Carestia",
+    "itIT": "Fame",
     "koKR": "기근",
-    "plPL": "Wygłodzenie",
-    "esMX": "Hambruna",
-    "jaJP": "飢饉",
-    "ptBR": "Penúria",
-    "ruRU": "Голод",
-    "zhCN": "饥荒"
+    "plPL": "Klęska głodu"
   },
   {
     "id": 20546,
     "Key": "Runeword40",
     "enUS": "Flickering Flame",
-    "zhTW": "閃爍火焰",
+    "zhTW": "火焰",
     "deDE": "Flamme",
-    "esES": "Llama trémula",
-    "frFR": "Flamme vacillante",
+    "esES": "Llama ",
+    "frFR": "Flamme",
     "itIT": "Fiamma",
-    "koKR": "꺼져가는 불길",
-    "plPL": "Płomień",
-    "esMX": "Llama parpadeante",
-    "jaJP": "揺らめく炎",
-    "ptBR": "Chama Tremeluzente",
-    "ruRU": "Мерцающее пламя",
-    "zhCN": "闪烁火焰"
+    "koKR": "불꽃",
+    "plPL": "Płomień"
   },
   {
     "id": 20547,
@@ -1828,29 +1293,19 @@
     "frFR": "Fortitude",
     "itIT": "Fermezza",
     "koKR": "인내",
-    "plPL": "Hart",
-    "esMX": "Fortaleza",
-    "jaJP": "不屈",
-    "ptBR": "Fortitude",
-    "ruRU": "Сила духа",
-    "zhCN": "刚毅"
+    "plPL": "Hart"
   },
   {
     "id": 20548,
     "Key": "Runeword42",
     "enUS": "Fortune",
-    "zhTW": "機運",
+    "zhTW": "幸運",
     "deDE": "Glück",
     "esES": "Fortuna",
     "frFR": "Fortune",
     "itIT": "Fortuna",
     "koKR": "행운",
-    "plPL": "Fortuna",
-    "esMX": "Fortuna",
-    "jaJP": "幸運",
-    "ptBR": "Fortuna",
-    "ruRU": "Удача",
-    "zhCN": "鸿运"
+    "plPL": "Fortuna"
   },
   {
     "id": 20549,
@@ -1859,15 +1314,10 @@
     "zhTW": "友情",
     "deDE": "Freundschaft",
     "esES": "Amistad",
-    "frFR": "Fraternité",
+    "frFR": "Ferveur",
     "itIT": "Amicizia",
     "koKR": "우정",
-    "plPL": "Przyjaźń",
-    "esMX": "Amistad",
-    "jaJP": "友情",
-    "ptBR": "Amizade",
-    "ruRU": "Дружба",
-    "zhCN": "友谊"
+    "plPL": "Przyjaźń"
   },
   {
     "id": 20550,
@@ -1876,15 +1326,10 @@
     "zhTW": "狂怒",
     "deDE": "Wut",
     "esES": "Furia",
-    "frFR": "Fureur",
+    "frFR": "Furie",
     "itIT": "Furia",
-    "koKR": "분노",
-    "plPL": "Furia",
-    "esMX": "Furia",
-    "jaJP": "激情",
-    "ptBR": "Fúria",
-    "ruRU": "Ярость",
-    "zhCN": "愤怒"
+    "koKR": "원한",
+    "plPL": "Furia"
   },
   {
     "id": 20551,
@@ -1893,15 +1338,10 @@
     "zhTW": "幽暗",
     "deDE": "Düsternis",
     "esES": "Melancolía",
-    "frFR": "Funérailles",
+    "frFR": "Guerre",
     "itIT": "Tenebre",
-    "koKR": "어스름",
-    "plPL": "Mrok",
-    "esMX": "Penumbra",
-    "jaJP": "陰鬱",
-    "ptBR": "Melancolia",
-    "ruRU": "Сумрак",
-    "zhCN": "阴霾"
+    "koKR": "우울",
+    "plPL": "Mrok"
   },
   {
     "id": 20552,
@@ -1912,13 +1352,8 @@
     "esES": "Gloria",
     "frFR": "Gloire",
     "itIT": "Gloria",
-    "koKR": "영예",
-    "plPL": "Chwała",
-    "esMX": "Gloria",
-    "jaJP": "栄光",
-    "ptBR": "Glória",
-    "ruRU": "Слава",
-    "zhCN": "光华"
+    "koKR": "영광",
+    "plPL": "Chwała"
   },
   {
     "id": 20553,
@@ -1927,15 +1362,10 @@
     "zhTW": "悔恨",
     "deDE": "Trauer",
     "esES": "Dolor",
-    "frFR": "Grand chagrin",
+    "frFR": "Griserie",
     "itIT": "Cordoglio",
-    "koKR": "슬픔",
-    "plPL": "Żal",
-    "esMX": "Pena",
-    "jaJP": "嘆き",
-    "ptBR": "Luto",
-    "ruRU": "Печаль",
-    "zhCN": "悔恨"
+    "koKR": "깊은 고뇌",
+    "plPL": "Żal"
   },
   {
     "id": 20554,
@@ -1944,15 +1374,10 @@
     "zhTW": "正義之手",
     "deDE": "Hand der Gerechtigkeit",
     "esES": "Mano justiciera",
-    "frFR": "Glaive de la justice",
+    "frFR": "Heaume",
     "itIT": "Mano della Giustizia",
     "koKR": "정의의 손길",
-    "plPL": "Ręka Sprawiedliwości",
-    "esMX": "Mano de la justicia",
-    "jaJP": "正義の手",
-    "ptBR": "Mão da Justiça",
-    "ruRU": "Длань правосудия",
-    "zhCN": "正义之手"
+    "plPL": "Ręka Sprawiedliwości"
   },
   {
     "id": 20555,
@@ -1964,12 +1389,7 @@
     "frFR": "Harmonie",
     "itIT": "Armonia",
     "koKR": "조화",
-    "plPL": "Harmonia",
-    "esMX": "Armonía",
-    "jaJP": "調和",
-    "ptBR": "Harmonia",
-    "ruRU": "Гармония",
-    "zhCN": "和谐"
+    "plPL": "Harmonia"
   },
   {
     "id": 20556,
@@ -1981,12 +1401,7 @@
     "frFR": "Haine",
     "itIT": "Odio",
     "koKR": "증오",
-    "plPL": "Nienawiść",
-    "esMX": "Odio",
-    "jaJP": "憎悪",
-    "ptBR": "Ódio",
-    "ruRU": "Ненависть",
-    "zhCN": "憎恨"
+    "plPL": "Nienawiść"
   },
   {
     "id": 20557,
@@ -1995,32 +1410,22 @@
     "zhTW": "橡樹之心",
     "deDE": "Herz der Eiche",
     "esES": "Corazón de roble",
-    "frFR": "Haut chêne",
+    "frFR": "Hérétique",
     "itIT": "Cuore della Quercia",
-    "koKR": "참나무의 심장",
-    "plPL": "Serce Dębu",
-    "esMX": "Corazón de roble",
-    "jaJP": "神木の心",
-    "ptBR": "Coração do Carvalho",
-    "ruRU": "Сердце дуба",
-    "zhCN": "橡树之心"
+    "koKR": "오크의 심장",
+    "plPL": "Serce Dębu"
   },
   {
     "id": 20558,
     "Key": "Runeword52",
     "enUS": "Heaven's Will",
-    "zhTW": "天堂意志",
+    "zhTW": "天堂的意識",
     "deDE": "Himmlischer Wille",
     "esES": "Voluntad del cielo",
-    "frFR": "Volonté des Cieux",
+    "frFR": "Hallebarde",
     "itIT": "Volontà Celeste",
-    "koKR": "천상의 의지",
-    "plPL": "Wola Niebios",
-    "esMX": "Voluntad del cielo",
-    "jaJP": "天命",
-    "ptBR": "Vontade do Paraíso",
-    "ruRU": "Воля небес",
-    "zhCN": "天堂意志"
+    "koKR": "천국의 의지",
+    "plPL": "Wola Niebios"
   },
   {
     "id": 20559,
@@ -2029,15 +1434,10 @@
     "zhTW": "神聖之淚",
     "deDE": "Heilige Tränen",
     "esES": "Lágrimas sagradas",
-    "frFR": "Larmes sacrées",
+    "frFR": "Hallucination",
     "itIT": "Sacre Lacrime",
     "koKR": "신성한 눈물",
-    "plPL": "Święta Łza",
-    "esMX": "Lágrimas sagradas",
-    "jaJP": "聖なる涙",
-    "ptBR": "Lágrimas Sagradas",
-    "ruRU": "Слезы святого",
-    "zhCN": "神圣之泪"
+    "plPL": "Święta Łza"
   },
   {
     "id": 20560,
@@ -2046,15 +1446,10 @@
     "zhTW": "神聖雷擊",
     "deDE": "Heiliger Donner",
     "esES": "Trueno sagrado",
-    "frFR": "Tonnerre sacré",
+    "frFR": "Halo",
     "itIT": "Sacro Tuono",
-    "koKR": "신성한 천둥",
-    "plPL": "Święty Grom",
-    "esMX": "Trueno sagrado",
-    "jaJP": "神の雷",
-    "ptBR": "Trovão Sagrado",
-    "ruRU": "Божественный гром",
-    "zhCN": "圣雷"
+    "koKR": "신성한 번개",
+    "plPL": "Święty Grom"
   },
   {
     "id": 20561,
@@ -2066,29 +1461,19 @@
     "frFR": "Honneur",
     "itIT": "Onore",
     "koKR": "명예",
-    "plPL": "Honor",
-    "esMX": "Honor",
-    "jaJP": "名誉",
-    "ptBR": "Honra",
-    "ruRU": "Честь",
-    "zhCN": "荣耀"
+    "plPL": "Honor"
   },
   {
     "id": 20562,
     "Key": "Runeword56",
     "enUS": "Revenge",
-    "zhTW": "報復",
+    "zhTW": "復仇",
     "deDE": "Rache",
-    "esES": "Revancha",
+    "esES": "Venganza",
     "frFR": "Revanche",
     "itIT": "Rivincita",
-    "koKR": "보복",
-    "plPL": "Mściwość",
-    "esMX": "Represalia",
-    "jaJP": "復讐",
-    "ptBR": "Revanche",
-    "ruRU": "Возмездие",
-    "zhCN": "报复"
+    "koKR": "복수",
+    "plPL": "Mściwość"
   },
   {
     "id": 20563,
@@ -2100,12 +1485,7 @@
     "frFR": "Humilité",
     "itIT": "Umiltà",
     "koKR": "겸손",
-    "plPL": "Pokora",
-    "esMX": "Humildad",
-    "jaJP": "謙虚",
-    "ptBR": "Humildade",
-    "ruRU": "Смирение",
-    "zhCN": "谦逊"
+    "plPL": "Pokora"
   },
   {
     "id": 20564,
@@ -2116,30 +1496,20 @@
     "esES": "Hambre",
     "frFR": "Faim",
     "itIT": "Fame",
-    "koKR": "굶주림",
-    "plPL": "Głód",
-    "esMX": "Hambre",
-    "jaJP": "飢え",
-    "ptBR": "Fome",
-    "ruRU": "Голод",
-    "zhCN": "饥饿"
+    "koKR": "기아",
+    "plPL": "Głód"
   },
   {
     "id": 20565,
     "Key": "Runeword59",
     "enUS": "Ice",
-    "zhTW": "寒冰",
+    "zhTW": "冰凍",
     "deDE": "Eis",
     "esES": "Hielo",
-    "frFR": "Glace",
+    "frFR": "Ire",
     "itIT": "Ghiaccio",
     "koKR": "얼음",
-    "plPL": "Lód",
-    "esMX": "Hielo",
-    "jaJP": "氷",
-    "ptBR": "Gelo",
-    "ruRU": "Лед",
-    "zhCN": "寒冰"
+    "plPL": "Lód"
   },
   {
     "id": 20566,
@@ -2148,49 +1518,34 @@
     "zhTW": "無限",
     "deDE": "Unendlichkeit",
     "esES": "Infinito",
-    "frFR": "Infinité",
+    "frFR": "Infini",
     "itIT": "Infinito",
-    "koKR": "무한",
-    "plPL": "Nieskończoność",
-    "esMX": "Infinito",
-    "jaJP": "無限",
-    "ptBR": "Infinito",
-    "ruRU": "Бесконечность",
-    "zhCN": "无限"
+    "koKR": "무한의 공간",
+    "plPL": "Nieskończoność"
   },
   {
     "id": 20567,
     "Key": "Runeword61",
     "enUS": "Innocence",
-    "zhTW": "純真",
+    "zhTW": "純潔",
     "deDE": "Unschuld",
     "esES": "Inocencia",
     "frFR": "Innocence",
     "itIT": "Innocenza",
     "koKR": "결백",
-    "plPL": "Niewinność",
-    "esMX": "Inocencia",
-    "jaJP": "無垢",
-    "ptBR": "Inocência",
-    "ruRU": "Невинность",
-    "zhCN": "无辜"
+    "plPL": "Niewinność"
   },
   {
     "id": 20568,
     "Key": "Runeword62",
     "enUS": "Insight",
-    "zhTW": "靈光",
+    "zhTW": "眼光",
     "deDE": "Einsicht",
     "esES": "Perspicacia",
-    "frFR": "Spiritualité",
-    "itIT": "Intuito",
-    "koKR": "통찰",
-    "plPL": "Olśnienie",
-    "esMX": "Percepción",
-    "jaJP": "洞察",
-    "ptBR": "Intuição",
-    "ruRU": "Прозрение",
-    "zhCN": "眼光"
+    "frFR": "Iris",
+    "itIT": "Vista Interiore",
+    "koKR": "통찰력",
+    "plPL": "Olśnienie"
   },
   {
     "id": 20569,
@@ -2202,12 +1557,7 @@
     "frFR": "Jalousie",
     "itIT": "Gelosia",
     "koKR": "질투",
-    "plPL": "Zazdrość",
-    "esMX": "Celos",
-    "jaJP": "嫉妬",
-    "ptBR": "Ciúme",
-    "ruRU": "Ревность",
-    "zhCN": "嫉妒"
+    "plPL": "Zazdrość"
   },
   {
     "id": 20570,
@@ -2219,12 +1569,7 @@
     "frFR": "Jugement",
     "itIT": "Giudizio",
     "koKR": "심판",
-    "plPL": "Osąd",
-    "esMX": "Juicio",
-    "jaJP": "審判",
-    "ptBR": "Julgamento",
-    "ruRU": "Правосудие",
-    "zhCN": "审判"
+    "plPL": "Osąd"
   },
   {
     "id": 20571,
@@ -2233,15 +1578,10 @@
     "zhTW": "王者的慈悲",
     "deDE": "Königliche Gnade",
     "esES": "Gracia del rey",
-    "frFR": "Grâce du roi",
+    "frFR": "Kana",
     "itIT": "Grazia del Re",
-    "koKR": "왕의 은총",
-    "plPL": "Królewska Łaska",
-    "esMX": "Gracia del rey",
-    "jaJP": "王の赦し",
-    "ptBR": "Graça Régia",
-    "ruRU": "Милость короля",
-    "zhCN": "王恩"
+    "koKR": "왕의 자비",
+    "plPL": "Królewska Łaska"
   },
   {
     "id": 20572,
@@ -2249,84 +1589,59 @@
     "enUS": "Kingslayer",
     "zhTW": "弒王者",
     "deDE": "Königsmord",
-    "esES": "Regicida",
-    "frFR": "Régicide",
-    "itIT": "Regicida",
-    "koKR": "왕 시해자",
-    "plPL": "Zabójca Królów",
-    "esMX": "Matarreyes",
-    "jaJP": "王殺し",
-    "ptBR": "Regicida",
-    "ruRU": "Цареубийца",
-    "zhCN": "弑君者"
+    "esES": "Asesino real",
+    "frFR": "Kaolin",
+    "itIT": "Massacratore",
+    "koKR": "킹슬레이어",
+    "plPL": "Zabójca królów"
   },
   {
     "id": 20573,
     "Key": "Runeword67",
     "enUS": "Knight's Vigil",
-    "zhTW": "騎士守望",
+    "zhTW": "騎士的警戒",
     "deDE": "Ritters Wacht",
     "esES": "Vela del caballero",
-    "frFR": "Veille du chevalier",
-    "itIT": "Veglia del Cavaliere",
-    "koKR": "기사의 경계",
-    "plPL": "Rycerska Warta",
-    "esMX": "Vigilia del caballero",
-    "jaJP": "騎士の見張り",
-    "ptBR": "Vigília do Cavaleiro",
-    "ruRU": "Бдение рыцаря",
-    "zhCN": "骑士之印"
+    "frFR": "Karma",
+    "itIT": "Re Vigile",
+    "koKR": "기사의 불침번",
+    "plPL": "Rycerska warta"
   },
   {
     "id": 20574,
     "Key": "Runeword68",
     "enUS": "Knowledge",
-    "zhTW": "學識",
+    "zhTW": "知識",
     "deDE": "Wissen",
     "esES": "Saber",
-    "frFR": "Connaissance",
+    "frFR": "Kappa",
     "itIT": "Conoscenza",
     "koKR": "지식",
-    "plPL": "Poznanie",
-    "esMX": "Conocimiento",
-    "jaJP": "知識",
-    "ptBR": "Conhecimento",
-    "ruRU": "Знание",
-    "zhCN": "知识"
+    "plPL": "Poznanie"
   },
   {
     "id": 20575,
     "Key": "Runeword69",
     "enUS": "Last Wish",
-    "zhTW": "最後遺願",
+    "zhTW": "最後希望",
     "deDE": "Letzter Wunsch",
     "esES": "Último deseo",
-    "frFR": "Dernière volonté",
+    "frFR": "Lèpre",
     "itIT": "Ultimo Desiderio",
     "koKR": "마지막 소원",
-    "plPL": "Ostatnie Życzenie",
-    "esMX": "Último deseo",
-    "jaJP": "最後の願い",
-    "ptBR": "Último Desejo",
-    "ruRU": "Последняя воля",
-    "zhCN": "临终之愿"
+    "plPL": "Ostatnie życzenie"
   },
   {
     "id": 20576,
     "Key": "Runeword70",
     "enUS": "Law",
-    "zhTW": "律法",
+    "zhTW": "法律",
     "deDE": "Gesetz",
     "esES": "Ley",
     "frFR": "Loi",
     "itIT": "Legge",
-    "koKR": "법률",
-    "plPL": "Prawo",
-    "esMX": "Ley",
-    "jaJP": "法",
-    "ptBR": "Lei",
-    "ruRU": "Закон",
-    "zhCN": "律法"
+    "koKR": "법",
+    "plPL": "Prawo"
   },
   {
     "id": 20577,
@@ -2335,15 +1650,10 @@
     "zhTW": "執法者",
     "deDE": "Gesetzesbringer",
     "esES": "Jurista",
-    "frFR": "Législateur",
+    "frFR": "Longévité",
     "itIT": "Legiferatore",
-    "koKR": "집행자",
-    "plPL": "Prawodawca",
-    "esMX": "Justiciero",
-    "jaJP": "法の番人",
-    "ptBR": "Justiceiro",
-    "ruRU": "Судия",
-    "zhCN": "执法者"
+    "koKR": "법률위반",
+    "plPL": "Łamiący prawo"
   },
   {
     "id": 20578,
@@ -2352,15 +1662,10 @@
     "zhTW": "葉子",
     "deDE": "Blatt",
     "esES": "Hoja",
-    "frFR": "Feuille",
+    "frFR": "Langueur",
     "itIT": "Foglia",
-    "koKR": "잎새",
-    "plPL": "Liść",
-    "esMX": "Hoja",
-    "jaJP": "葉",
-    "ptBR": "Folha",
-    "ruRU": "Лист",
-    "zhCN": "叶子"
+    "koKR": "꽃잎",
+    "plPL": "Liść"
   },
   {
     "id": 20579,
@@ -2369,15 +1674,10 @@
     "zhTW": "閃電",
     "deDE": "Blitzschlag",
     "esES": "Rayo",
-    "frFR": "Foudre",
+    "frFR": "Larme",
     "itIT": "Fulmine",
-    "koKR": "번개",
-    "plPL": "Błyskawica",
-    "esMX": "Rayo",
-    "jaJP": "稲妻",
-    "ptBR": "Eletricidade",
-    "ruRU": "Молния",
-    "zhCN": "闪电"
+    "koKR": "빛",
+    "plPL": "Błyskawica"
   },
   {
     "id": 20580,
@@ -2386,15 +1686,10 @@
     "zhTW": "獅子心",
     "deDE": "Löwenherz",
     "esES": "Corazón de león",
-    "frFR": "Cœur-de-lion",
+    "frFR": "Livre",
     "itIT": "Cuor di Leone",
-    "koKR": "용맹",
-    "plPL": "Lwie Serce",
-    "esMX": "Corazón de león",
-    "jaJP": "勇猛",
-    "ptBR": "Coração de Leão",
-    "ruRU": "Львиное сердце",
-    "zhCN": "狮心"
+    "koKR": "용맹한자",
+    "plPL": "Lwie Serce"
   },
   {
     "id": 20581,
@@ -2402,16 +1697,11 @@
     "enUS": "Lore",
     "zhTW": "知識",
     "deDE": "Überlieferung",
-    "esES": "Acervo",
-    "frFR": "Savoir",
+    "esES": "Popular",
+    "frFR": "Lapsus",
     "itIT": "Dottrina",
-    "koKR": "전승",
-    "plPL": "Wiedza",
-    "esMX": "Historia",
-    "jaJP": "伝承",
-    "ptBR": "Legado",
-    "ruRU": "История",
-    "zhCN": "学识"
+    "koKR": "학식",
+    "plPL": "Wiedza"
   },
   {
     "id": 20582,
@@ -2420,15 +1710,10 @@
     "zhTW": "愛情",
     "deDE": "Liebe",
     "esES": "Amor",
-    "frFR": "Lien amoureux",
+    "frFR": "Lambeaux",
     "itIT": "Amore",
     "koKR": "사랑",
-    "plPL": "Miłość",
-    "esMX": "Amor",
-    "jaJP": "愛",
-    "ptBR": "Amor",
-    "ruRU": "Любовь",
-    "zhCN": "爱情"
+    "plPL": "Miłość"
   },
   {
     "id": 20583,
@@ -2439,13 +1724,8 @@
     "esES": "Lealtad",
     "frFR": "Loyauté",
     "itIT": "Fedeltà",
-    "koKR": "충심",
-    "plPL": "Lojalność",
-    "esMX": "Lealtad",
-    "jaJP": "忠義",
-    "ptBR": "Lealdade",
-    "ruRU": "Преданность",
-    "zhCN": "忠诚"
+    "koKR": "충성",
+    "plPL": "Lojalność"
   },
   {
     "id": 20584,
@@ -2456,13 +1736,8 @@
     "esES": "Lujuria",
     "frFR": "Luxure",
     "itIT": "Lussuria",
-    "koKR": "욕정",
-    "plPL": "Żądza",
-    "esMX": "Lujuria",
-    "jaJP": "熱望",
-    "ptBR": "Luxúria",
-    "ruRU": "Похоть",
-    "zhCN": "欲望"
+    "koKR": "욕망",
+    "plPL": "Żądza"
   },
   {
     "id": 20585,
@@ -2471,15 +1746,10 @@
     "zhTW": "瘋狂",
     "deDE": "Wahnsinn",
     "esES": "Locura",
-    "frFR": "Aliénation",
+    "frFR": "Malice",
     "itIT": "Follia",
     "koKR": "광기",
-    "plPL": "Szaleństwo",
-    "esMX": "Locura",
-    "jaJP": "狂気",
-    "ptBR": "Loucura",
-    "ruRU": "Безумие",
-    "zhCN": "疯狂"
+    "plPL": "Szaleństwo"
   },
   {
     "id": 20586,
@@ -2488,15 +1758,10 @@
     "zhTW": "怨恨",
     "deDE": "Boshaftigkeit",
     "esES": "Maldad",
-    "frFR": "Méchanceté",
+    "frFR": "Méchanceté ",
     "itIT": "Malizia",
-    "koKR": "악의",
-    "plPL": "Złośliwość",
-    "esMX": "Malicia",
-    "jaJP": "恨み",
-    "ptBR": "Malícia",
-    "ruRU": "Злоба",
-    "zhCN": "怨恨"
+    "koKR": "원환",
+    "plPL": "Złośliwość"
   },
   {
     "id": 20587,
@@ -2505,15 +1770,10 @@
     "zhTW": "旋律",
     "deDE": "Melodie",
     "esES": "Melodía",
-    "frFR": "Mélodie",
+    "frFR": "Melodie",
     "itIT": "Melodia",
-    "koKR": "선율",
-    "plPL": "Melodia",
-    "esMX": "Melodía",
-    "jaJP": "旋律",
-    "ptBR": "Melodia",
-    "ruRU": "Мелодия",
-    "zhCN": "旋律"
+    "koKR": "멜로디",
+    "plPL": "Melodia"
   },
   {
     "id": 20588,
@@ -2525,12 +1785,7 @@
     "frFR": "Mémoire",
     "itIT": "Memoria",
     "koKR": "기억",
-    "plPL": "Pamięć",
-    "esMX": "Memoria",
-    "jaJP": "記憶",
-    "ptBR": "Memória",
-    "ruRU": "Память",
-    "zhCN": "回忆"
+    "plPL": "Pamięć"
   },
   {
     "id": 20589,
@@ -2539,32 +1794,22 @@
     "zhTW": "迷霧",
     "deDE": "Nebel",
     "esES": "Bruma",
-    "frFR": "Brume",
+    "frFR": "Marée",
     "itIT": "Bruma",
-    "koKR": "안개",
-    "plPL": "Mgła",
-    "esMX": "Bruma",
-    "jaJP": "霧",
-    "ptBR": "Névoa",
-    "ruRU": "Туман",
-    "zhCN": "迷雾"
+    "koKR": "엷은 안개",
+    "plPL": "Mgła"
   },
   {
     "id": 20590,
     "Key": "Runeword85",
     "enUS": "Morning",
-    "zhTW": "清晨",
+    "zhTW": "早晨",
     "deDE": "Morgen",
     "esES": "Mañana",
     "frFR": "Matin",
     "itIT": "Mattino",
     "koKR": "아침",
-    "plPL": "Poranek",
-    "esMX": "Mañana",
-    "jaJP": "朝",
-    "ptBR": "Manhã",
-    "ruRU": "Утро",
-    "zhCN": "清晨"
+    "plPL": "Poranek"
   },
   {
     "id": 20591,
@@ -2575,13 +1820,8 @@
     "esES": "Misterio",
     "frFR": "Mystère",
     "itIT": "Mistero",
-    "koKR": "신비",
-    "plPL": "Tajemnica",
-    "esMX": "Misterio",
-    "jaJP": "神秘",
-    "ptBR": "Mistério",
-    "ruRU": "Загадка",
-    "zhCN": "谜题"
+    "koKR": "미스테리",
+    "plPL": "Tajemnica"
   },
   {
     "id": 20592,
@@ -2593,12 +1833,7 @@
     "frFR": "Mythe",
     "itIT": "Mito",
     "koKR": "신화",
-    "plPL": "Mit",
-    "esMX": "Mito",
-    "jaJP": "神話",
-    "ptBR": "Mito",
-    "ruRU": "Миф",
-    "zhCN": "神话"
+    "plPL": "Mit"
   },
   {
     "id": 20593,
@@ -2609,30 +1844,20 @@
     "esES": "Nadir",
     "frFR": "Nadir",
     "itIT": "Nadir",
-    "koKR": "구렁텅이",
-    "plPL": "Nadir",
-    "esMX": "Nadir",
-    "jaJP": "奈落",
-    "ptBR": "Nadir",
-    "ruRU": "Упадок",
-    "zhCN": "天底"
+    "koKR": "천저",
+    "plPL": "Nadir"
   },
   {
     "id": 20594,
     "Key": "Runeword89",
     "enUS": "Nature's Kingdom",
-    "zhTW": "自然王國",
+    "zhTW": "天然的王國",
     "deDE": "Königreich der Natur",
-    "esES": "Reino de la naturaleza",
+    "esES": "Imperio de la naturaleza",
     "frFR": "Nature",
     "itIT": "Regno della Natura",
     "koKR": "자연의 왕국",
-    "plPL": "Królestwo Natury",
-    "esMX": "Reino de la naturaleza",
-    "jaJP": "自然の王国",
-    "ptBR": "Reino da Natureza",
-    "ruRU": "Царство природы",
-    "zhCN": "自然王国"
+    "plPL": "Królestwo Natury"
   },
   {
     "id": 20595,
@@ -2644,12 +1869,7 @@
     "frFR": "Nuit",
     "itIT": "Notte",
     "koKR": "밤",
-    "plPL": "Noc",
-    "esMX": "Noche",
-    "jaJP": "夜",
-    "ptBR": "Noite",
-    "ruRU": "Ночь",
-    "zhCN": "黑夜"
+    "plPL": "Noc"
   },
   {
     "id": 20596,
@@ -2658,15 +1878,10 @@
     "zhTW": "誓約",
     "deDE": "Eid",
     "esES": "Juramento",
-    "frFR": "Serment",
+    "frFR": "Orme",
     "itIT": "Giuramento",
     "koKR": "서약",
-    "plPL": "Przysięga",
-    "esMX": "Juramento",
-    "jaJP": "誓い",
-    "ptBR": "Juramento",
-    "ruRU": "Клятва",
-    "zhCN": "誓言"
+    "plPL": "Przysięga"
   },
   {
     "id": 20597,
@@ -2678,12 +1893,7 @@
     "frFR": "Obéissance ",
     "itIT": "Obbedienza",
     "koKR": "순종",
-    "plPL": "Posłuszeństwo",
-    "esMX": "Obediencia",
-    "jaJP": "服従",
-    "ptBR": "Obediência",
-    "ruRU": "Послушание",
-    "zhCN": "顺从"
+    "plPL": "Posłuszeństwo"
   },
   {
     "id": 20598,
@@ -2695,29 +1905,19 @@
     "frFR": "Oubli",
     "itIT": "Oblio",
     "koKR": "망각",
-    "plPL": "Zapomnienie",
-    "esMX": "Olvido",
-    "jaJP": "忘却",
-    "ptBR": "Esquecimento",
-    "ruRU": "Забвение",
-    "zhCN": "湮灭"
+    "plPL": "Zapomnienie"
   },
   {
     "id": 20599,
     "Key": "Runeword94",
     "enUS": "Obsession",
-    "zhTW": "執念",
+    "zhTW": "著魔",
     "deDE": "Besessenheit",
     "esES": "Obsesión",
     "frFR": "Obsession",
     "itIT": "Ossessione",
-    "koKR": "집착",
-    "plPL": "Obsesja",
-    "esMX": "Obsesión",
-    "jaJP": "執着",
-    "ptBR": "Obsessão",
-    "ruRU": "Помешательство",
-    "zhCN": "执着"
+    "koKR": "집념",
+    "plPL": "Obsesja"
   },
   {
     "id": 20600,
@@ -2729,46 +1929,31 @@
     "frFR": "Passion",
     "itIT": "Passione",
     "koKR": "열정",
-    "plPL": "Pasja",
-    "esMX": "Pasión",
-    "jaJP": "情熱",
-    "ptBR": "Paixão",
-    "ruRU": "Страсть",
-    "zhCN": "热情"
+    "plPL": "Pasja"
   },
   {
     "id": 20601,
     "Key": "Runeword96",
     "enUS": "Patience",
-    "zhTW": "耐心",
+    "zhTW": "忍耐",
     "deDE": "Geduld",
     "esES": "Paciencia",
     "frFR": "Patience",
     "itIT": "Pazienza",
-    "koKR": "끈기",
-    "plPL": "Cierpliwość",
-    "esMX": "Paciencia",
-    "jaJP": "忍耐",
-    "ptBR": "Paciência",
-    "ruRU": "Терпение",
-    "zhCN": "耐心"
+    "koKR": "인내",
+    "plPL": "Cierpliowość"
   },
   {
     "id": 20602,
     "Key": "Runeword97",
     "enUS": "Pattern",
-    "zhTW": "圖紋",
+    "zhTW": "啪噠",
     "deDE": "Prasseln",
-    "esES": "Patrón",
-    "frFR": "Patron",
-    "itIT": "Trama",
-    "koKR": "귀감",
-    "plPL": "Wzorzec",
-    "esMX": "Patrón",
-    "jaJP": "模範",
-    "ptBR": "Padrão",
-    "ruRU": "Узор",
-    "zhCN": "典范"
+    "esES": "Golpeteo",
+    "frFR": "Parchemin",
+    "itIT": "Scalpiccio",
+    "koKR": "은어",
+    "plPL": "Tupot"
   },
   {
     "id": 20603,
@@ -2780,29 +1965,19 @@
     "frFR": "Paix",
     "itIT": "Pace",
     "koKR": "평화",
-    "plPL": "Pokój",
-    "esMX": "Paz",
-    "jaJP": "平和",
-    "ptBR": "Paz",
-    "ruRU": "Мир",
-    "zhCN": "平和"
+    "plPL": "Pokój"
   },
   {
     "id": 20604,
     "Key": "Runeword99",
     "enUS": "Voice of Reason",
-    "zhTW": "理性之聲",
+    "zhTW": "思考之聲",
     "deDE": "Stimme der Vernunft",
     "esES": "Voz de la razón",
-    "frFR": "Voix de la raison",
+    "frFR": "Vérité",
     "itIT": "Voce della Ragione",
-    "koKR": "이성의 목소리",
-    "plPL": "Głos Rozsądku",
-    "esMX": "Voz de la razón",
-    "jaJP": "理知の声",
-    "ptBR": "Voz da Razão",
-    "ruRU": "Голос разума",
-    "zhCN": "理智之声"
+    "koKR": "이유있는 항변",
+    "plPL": "Głos rozsądku"
   },
   {
     "id": 20605,
@@ -2811,15 +1986,10 @@
     "zhTW": "懺悔",
     "deDE": "Reue",
     "esES": "Penitencia",
-    "frFR": "Pénitence",
+    "frFR": "Pleutre",
     "itIT": "Penitenza",
-    "koKR": "참회",
-    "plPL": "Skrucha",
-    "esMX": "Penitencia",
-    "jaJP": "懺悔",
-    "ptBR": "Penitência",
-    "ruRU": "Покаяние",
-    "zhCN": "忏悔"
+    "koKR": "속죄",
+    "plPL": "Skrucha"
   },
   {
     "id": 20606,
@@ -2831,12 +2001,7 @@
     "frFR": "Péril",
     "itIT": "Pericolo",
     "koKR": "위기",
-    "plPL": "Niebezpieczeństwo",
-    "esMX": "Riesgo",
-    "jaJP": "危機",
-    "ptBR": "Perigo",
-    "ruRU": "Опасность",
-    "zhCN": "灾劫"
+    "plPL": "Niebezpieczeństwo"
   },
   {
     "id": 20607,
@@ -2847,13 +2012,8 @@
     "esES": "Pestilencia",
     "frFR": "Pestilence",
     "itIT": "Pestilenza",
-    "koKR": "질병",
-    "plPL": "Zaraza",
-    "esMX": "Pestilencia",
-    "jaJP": "悪疫",
-    "ptBR": "Pestilência",
-    "ruRU": "Мор",
-    "zhCN": "疾病"
+    "koKR": "전염병",
+    "plPL": "Zaraza"
   },
   {
     "id": 20608,
@@ -2865,12 +2025,7 @@
     "frFR": "Phénix",
     "itIT": "Fenice",
     "koKR": "불사조",
-    "plPL": "Feniks",
-    "esMX": "Fénix",
-    "jaJP": "不死鳥",
-    "ptBR": "Fênix",
-    "ruRU": "Феникс",
-    "zhCN": "凤凰"
+    "plPL": "Feniks"
   },
   {
     "id": 20609,
@@ -2882,12 +2037,7 @@
     "frFR": "Piété",
     "itIT": "Pietà",
     "koKR": "경건",
-    "plPL": "Pobożność",
-    "esMX": "Piedad",
-    "jaJP": "敬神",
-    "ptBR": "Piedade",
-    "ruRU": "Благочестие",
-    "zhCN": "虔敬"
+    "plPL": "Pobożność"
   },
   {
     "id": 20610,
@@ -2896,15 +2046,10 @@
     "zhTW": "信念之柱",
     "deDE": "Säule des Glaubens",
     "esES": "Pilar de fe",
-    "frFR": "Pilier de la foi",
+    "frFR": "Pilier",
     "itIT": "Pilastro della Fede",
-    "koKR": "신념의 기둥",
-    "plPL": "Filar Wiary",
-    "esMX": "Pilar de fe",
-    "jaJP": "信仰の柱",
-    "ptBR": "Pilar da Fé",
-    "ruRU": "Столп веры",
-    "zhCN": "信念之柱"
+    "koKR": "믿음의 중심",
+    "plPL": "Słup Wiary"
   },
   {
     "id": 20611,
@@ -2915,13 +2060,8 @@
     "esES": "Peste",
     "frFR": "Peste",
     "itIT": "Contagio",
-    "koKR": "역병",
-    "plPL": "Plaga",
-    "esMX": "Peste",
-    "jaJP": "災厄",
-    "ptBR": "Peste",
-    "ruRU": "Чума",
-    "zhCN": "瘟疫"
+    "koKR": "페스트",
+    "plPL": "Plaga"
   },
   {
     "id": 20612,
@@ -2930,15 +2070,10 @@
     "zhTW": "頌揚",
     "deDE": "Lobpreisung",
     "esES": "Alabanza",
-    "frFR": "Louange",
+    "frFR": "Pluie",
     "itIT": "Lode",
-    "koKR": "칭송",
-    "plPL": "Pochwała",
-    "esMX": "Loa",
-    "jaJP": "賛美",
-    "ptBR": "Louvor",
-    "ruRU": "Похвала",
-    "zhCN": "赞美"
+    "koKR": "찬사",
+    "plPL": "Pochwała"
   },
   {
     "id": 20613,
@@ -2948,14 +2083,9 @@
     "deDE": "Gebet",
     "esES": "Oración",
     "frFR": "Prière",
-    "itIT": "Preghiera",
-    "koKR": "기도",
-    "plPL": "Modlitwa",
-    "esMX": "Plegaria",
-    "jaJP": "祈願",
-    "ptBR": "Prece",
-    "ruRU": "Молитва",
-    "zhCN": "祈祷"
+    "itIT": "Questuante",
+    "koKR": "기원",
+    "plPL": "Modlitwa"
   },
   {
     "id": 20614,
@@ -2964,66 +2094,46 @@
     "zhTW": "驕傲",
     "deDE": "Stolz",
     "esES": "Orgullo",
-    "frFR": "Fierté",
-    "itIT": "Superbia",
-    "koKR": "긍지",
-    "plPL": "Duma",
-    "esMX": "Orgullo",
-    "jaJP": "誇り",
-    "ptBR": "Orgulho",
-    "ruRU": "Гордость",
-    "zhCN": "骄傲"
+    "frFR": "Pierre",
+    "itIT": "Orgoglio",
+    "koKR": "자존심",
+    "plPL": "Duma"
   },
   {
     "id": 20615,
     "Key": "Runeword110",
     "enUS": "Principle",
-    "zhTW": "原則",
+    "zhTW": "原理",
     "deDE": "Prinzip",
     "esES": "Principio",
     "frFR": "Principe",
     "itIT": "Principio",
-    "koKR": "원칙",
-    "plPL": "Zasada",
-    "esMX": "Principio",
-    "jaJP": "原理",
-    "ptBR": "Princípio",
-    "ruRU": "Убеждение",
-    "zhCN": "信条"
+    "koKR": "원리원칙",
+    "plPL": "Zasada"
   },
   {
     "id": 20616,
     "Key": "Runeword111",
     "enUS": "Prowess in Battle",
-    "zhTW": "勇戰之力",
+    "zhTW": "戰鬥中的勇氣",
     "deDE": "Tapferkeit im Kampf",
     "esES": "Habilidad en combate",
     "frFR": "Prouesse",
-    "itIT": "Prodezza",
-    "koKR": "전장의 기량",
-    "plPL": "Sprawność Bojowa",
-    "esMX": "Destreza en combate",
-    "jaJP": "武勇",
-    "ptBR": "Perícia em Batalha",
-    "ruRU": "Доблесть",
-    "zhCN": "战力"
+    "itIT": "Valore",
+    "koKR": "전장의 역량",
+    "plPL": "Sprawność bojowa"
   },
   {
     "id": 20617,
     "Key": "Runeword112",
     "enUS": "Prudence",
-    "zhTW": "謹慎",
+    "zhTW": "謹重",
     "deDE": "Besonnenheit",
     "esES": "Prudencia",
     "frFR": "Prudence",
     "itIT": "Prudenza",
-    "koKR": "신중",
-    "plPL": "Rozwaga",
-    "esMX": "Prudencia",
-    "jaJP": "分別",
-    "ptBR": "Prudência",
-    "ruRU": "Благоразумие",
-    "zhCN": "谨慎"
+    "koKR": "현명",
+    "plPL": "Rozwaga"
   },
   {
     "id": 20618,
@@ -3034,13 +2144,8 @@
     "esES": "Castigo",
     "frFR": "Punition",
     "itIT": "Punizione",
-    "koKR": "징벌",
-    "plPL": "Kara",
-    "esMX": "Castigo",
-    "jaJP": "罰",
-    "ptBR": "Punição",
-    "ruRU": "Наказание",
-    "zhCN": "惩罚"
+    "koKR": "처벌",
+    "plPL": "Kara"
   },
   {
     "id": 20619,
@@ -3052,12 +2157,7 @@
     "frFR": "Pureté",
     "itIT": "Purezza",
     "koKR": "순수",
-    "plPL": "Czystość",
-    "esMX": "Pureza",
-    "jaJP": "純粋",
-    "ptBR": "Pureza",
-    "ruRU": "Чистота",
-    "zhCN": "纯洁"
+    "plPL": "Czystość"
   },
   {
     "id": 20620,
@@ -3069,12 +2169,7 @@
     "frFR": "Question",
     "itIT": "Quesito",
     "koKR": "의문",
-    "plPL": "Pytanie",
-    "esMX": "Pregunta",
-    "jaJP": "疑問",
-    "ptBR": "Questão",
-    "ruRU": "Вопрос",
-    "zhCN": "质问"
+    "plPL": "Pytanie"
   },
   {
     "id": 20621,
@@ -3085,13 +2180,8 @@
     "esES": "Resplandor",
     "frFR": "Rayon",
     "itIT": "Fulgore",
-    "koKR": "광휘",
-    "plPL": "Blask",
-    "esMX": "Resplandor",
-    "jaJP": "輝き",
-    "ptBR": "Luminosidade",
-    "ruRU": "Сияние",
-    "zhCN": "光辉"
+    "koKR": "찬란한 빛",
+    "plPL": "Blask"
   },
   {
     "id": 20622,
@@ -3100,15 +2190,10 @@
     "zhTW": "降雨",
     "deDE": "Regen",
     "esES": "Lluvia",
-    "frFR": "Pluie",
+    "frFR": "Rage",
     "itIT": "Pioggia",
     "koKR": "비",
-    "plPL": "Deszcz",
-    "esMX": "Lluvia",
-    "jaJP": "雨",
-    "ptBR": "Chuva",
-    "ruRU": "Ливень",
-    "zhCN": "暴雨"
+    "plPL": "Deszcz"
   },
   {
     "id": 20623,
@@ -3119,13 +2204,8 @@
     "esES": "Razón",
     "frFR": "Raison",
     "itIT": "Ragione",
-    "koKR": "이성",
-    "plPL": "Rozsądek",
-    "esMX": "Razón",
-    "jaJP": "理性",
-    "ptBR": "Razão",
-    "ruRU": "Разум",
-    "zhCN": "理性"
+    "koKR": "변명",
+    "plPL": "Rozsądek"
   },
   {
     "id": 20624,
@@ -3133,50 +2213,35 @@
     "enUS": "Red",
     "zhTW": "鮮紅",
     "deDE": "Röte",
-    "esES": "Rojez",
+    "esES": "Rojo",
     "frFR": "Rouge",
-    "itIT": "Rosso",
-    "koKR": "핏빛",
-    "plPL": "Czerwień",
-    "esMX": "Rojo",
-    "jaJP": "赤",
-    "ptBR": "Vermelho",
-    "ruRU": "Багрянец",
-    "zhCN": "绯红"
+    "itIT": "Rossa",
+    "koKR": "레드",
+    "plPL": "Czerwień"
   },
   {
     "id": 20625,
     "Key": "Runeword120",
     "enUS": "Rhyme",
-    "zhTW": "聲韻",
+    "zhTW": "押韻",
     "deDE": "Reim",
     "esES": "Rima",
     "frFR": "Rime",
     "itIT": "Rima",
-    "koKR": "각운",
-    "plPL": "Rym",
-    "esMX": "Rima",
-    "jaJP": "韻",
-    "ptBR": "Rima",
-    "ruRU": "Рифма",
-    "zhCN": "韵律"
+    "koKR": "제왕 운시",
+    "plPL": "Rym"
   },
   {
     "id": 20626,
     "Key": "Runeword121",
     "enUS": "Rift",
-    "zhTW": "裂隙",
+    "zhTW": "裂縫",
     "deDE": "Zerrissenheit",
     "esES": "Grieta",
-    "frFR": "Rupture",
-    "itIT": "Varco",
+    "frFR": "Rigodon",
+    "itIT": "Squarcio",
     "koKR": "균열",
-    "plPL": "Szczelina",
-    "esMX": "Grieta",
-    "jaJP": "不和",
-    "ptBR": "Fenda",
-    "ruRU": "Разлом",
-    "zhCN": "裂隙"
+    "plPL": "Szczelina"
   },
   {
     "id": 20627,
@@ -3188,46 +2253,31 @@
     "frFR": "Sanctuaire",
     "itIT": "Santuario",
     "koKR": "성역",
-    "plPL": "Sanktuarium",
-    "esMX": "Santuario",
-    "jaJP": "聖域",
-    "ptBR": "Santuário",
-    "ruRU": "Убежище",
-    "zhCN": "庇护"
+    "plPL": "Sanktuarium"
   },
   {
     "id": 20628,
     "Key": "Runeword123",
     "enUS": "Serendipity",
-    "zhTW": "機緣",
+    "zhTW": "奇遇",
     "deDE": "Glückseligkeit",
     "esES": "Serendipia",
-    "frFR": "Veine",
+    "frFR": "Serpent",
     "itIT": "Serendipità",
-    "koKR": "우연한 행운",
-    "plPL": "Łut Szczęścia",
-    "esMX": "Serendipia",
-    "jaJP": "僥倖",
-    "ptBR": "Acaso",
-    "ruRU": "Прозорливость",
-    "zhCN": "奇遇"
+    "koKR": "세런디퍼티",
+    "plPL": "Przypadkowość"
   },
   {
     "id": 20629,
     "Key": "Runeword124",
     "enUS": "Shadow",
-    "zhTW": "暗影",
+    "zhTW": "影子",
     "deDE": "Schatten",
     "esES": "Sombra",
-    "frFR": "Ombre",
+    "frFR": "Serment",
     "itIT": "Ombra",
     "koKR": "그림자",
-    "plPL": "Cień",
-    "esMX": "Sombra",
-    "jaJP": "闇",
-    "ptBR": "Sombra",
-    "ruRU": "Тень",
-    "zhCN": "阴影"
+    "plPL": "Cień"
   },
   {
     "id": 20630,
@@ -3236,15 +2286,10 @@
     "zhTW": "懷疑之影",
     "deDE": "Schatten des Zweifels",
     "esES": "Sombra de duda",
-    "frFR": "Ombre du doute",
+    "frFR": "Sou",
     "itIT": "Ombra del Dubbio",
     "koKR": "의심의 그림자",
-    "plPL": "Cień Wątpliwości",
-    "esMX": "Sombra de la duda",
-    "jaJP": "疑惑の影",
-    "ptBR": "Sombra da Dúvida",
-    "ruRU": "Тень сомнения",
-    "zhCN": "疑虑之影"
+    "plPL": "Cień Wątpliwości"
   },
   {
     "id": 20631,
@@ -3256,29 +2301,19 @@
     "frFR": "Silence",
     "itIT": "Silenzio",
     "koKR": "침묵",
-    "plPL": "Cisza",
-    "esMX": "Silencio",
-    "jaJP": "静寂",
-    "ptBR": "Silêncio",
-    "ruRU": "Безмолвие",
-    "zhCN": "沉默"
+    "plPL": "Cisza"
   },
   {
     "id": 20632,
     "Key": "Runeword127",
     "enUS": "Siren's Song",
-    "zhTW": "賽蓮之歌",
+    "zhTW": "賽連之歌",
     "deDE": "Sirenengesang",
     "esES": "Canto de sirena",
     "frFR": "Sirène",
     "itIT": "Canto della Sirena",
-    "koKR": "세이렌의 노래",
-    "plPL": "Pieśń Syreny",
-    "esMX": "Canto de sirena",
-    "jaJP": "セイレーンの歌",
-    "ptBR": "Canto da Sirena",
-    "ruRU": "Песнь сирены",
-    "zhCN": "海妖之歌"
+    "koKR": "사이렌의 노래",
+    "plPL": "Pieśń Syreny"
   },
   {
     "id": 20633,
@@ -3287,15 +2322,10 @@
     "zhTW": "煙霧",
     "deDE": "Rauch",
     "esES": "Humo",
-    "frFR": "Fumée",
+    "frFR": "Soupe",
     "itIT": "Fumo",
     "koKR": "연기",
-    "plPL": "Dym",
-    "esMX": "Humo",
-    "jaJP": "煙",
-    "ptBR": "Fumaça",
-    "ruRU": "Дым",
-    "zhCN": "烟雾"
+    "plPL": "Dym"
   },
   {
     "id": 20634,
@@ -3304,15 +2334,10 @@
     "zhTW": "哀傷",
     "deDE": "Traurigkeit",
     "esES": "Tristeza",
-    "frFR": "Tristesse",
+    "frFR": "Sel",
     "itIT": "Rimorso",
-    "koKR": "비탄",
-    "plPL": "Smutek",
-    "esMX": "Melancolía",
-    "jaJP": "悲哀",
-    "ptBR": "Mágoa",
-    "ruRU": "Скорбь",
-    "zhCN": "悲伤"
+    "koKR": "소로우",
+    "plPL": "Smutek"
   },
   {
     "id": 20635,
@@ -3320,16 +2345,11 @@
     "enUS": "Spirit",
     "zhTW": "精神",
     "deDE": "Geist",
-    "esES": "Espíritu",
+    "esES": "Espíritu  ",
     "frFR": "Esprit",
     "itIT": "Spirito",
-    "koKR": "영혼",
-    "plPL": "Duch",
-    "esMX": "Espíritu",
-    "jaJP": "精霊",
-    "ptBR": "Espírito",
-    "ruRU": "Дух",
-    "zhCN": "精神"
+    "koKR": "스피리트",
+    "plPL": "Duch"
   },
   {
     "id": 20636,
@@ -3340,13 +2360,8 @@
     "esES": "Esplendor",
     "frFR": "Splendeur",
     "itIT": "Splendore",
-    "koKR": "광채",
-    "plPL": "Splendor",
-    "esMX": "Esplendor",
-    "jaJP": "壮麗",
-    "ptBR": "Esplendor",
-    "ruRU": "Великолепие",
-    "zhCN": "壮美"
+    "koKR": "스플렌더",
+    "plPL": "Splendor"
   },
   {
     "id": 20637,
@@ -3355,15 +2370,10 @@
     "zhTW": "星光",
     "deDE": "Sternenlicht",
     "esES": "Luz de las estrellas",
-    "frFR": "Lumière stellaire",
-    "itIT": "Luce Stellare",
-    "koKR": "별빛",
-    "plPL": "Światło Gwiazd",
-    "esMX": "Luz estelar",
-    "jaJP": "星の光",
-    "ptBR": "Luz Estelar",
-    "ruRU": "Звездный свет",
-    "zhCN": "星光"
+    "frFR": "Soleil",
+    "itIT": "Luce delle Stelle",
+    "koKR": "스타라이트",
+    "plPL": "Światło gwiazd"
   },
   {
     "id": 20638,
@@ -3372,15 +2382,10 @@
     "zhTW": "隱密",
     "deDE": "Verstohlenheit",
     "esES": "Sigilo",
-    "frFR": "Discrétion",
+    "frFR": "Sillon",
     "itIT": "Furtività",
-    "koKR": "잠행",
-    "plPL": "Skradanie",
-    "esMX": "Sigilo",
-    "jaJP": "隠密",
-    "ptBR": "Furtividade",
-    "ruRU": "Незаметность",
-    "zhCN": "隐秘"
+    "koKR": "스텔스",
+    "plPL": "Skradanie się"
   },
   {
     "id": 20639,
@@ -3389,15 +2394,10 @@
     "zhTW": "鋼鐵",
     "deDE": "Stahl",
     "esES": "Acero",
-    "frFR": "Acier",
+    "frFR": "Style",
     "itIT": "Acciaio",
-    "koKR": "강철",
-    "plPL": "Stal",
-    "esMX": "Acero",
-    "jaJP": "鋼",
-    "ptBR": "Aço",
-    "ruRU": "Сталь",
-    "zhCN": "钢铁"
+    "koKR": "스틸",
+    "plPL": "Stal"
   },
   {
     "id": 20640,
@@ -3406,32 +2406,22 @@
     "zhTW": "寂靜之水",
     "deDE": "Stilles Wasser",
     "esES": "Aguas tranquilas",
-    "frFR": "Eaux calmes",
-    "itIT": "Acqua Ferma",
-    "koKR": "고요한 물",
-    "plPL": "Spokojna Woda",
-    "esMX": "Agua estancada",
-    "jaJP": "淀み",
-    "ptBR": "Água Parada",
-    "ruRU": "Тихие воды",
-    "zhCN": "止水"
+    "frFR": "Sérénité",
+    "itIT": "Acqua Immobile",
+    "koKR": "스틸 워터",
+    "plPL": "Spokojna woda"
   },
   {
     "id": 20641,
     "Key": "Runeword136",
     "enUS": "Sting",
-    "zhTW": "螫刺",
+    "zhTW": "刺傷",
     "deDE": "Stachel",
     "esES": "Aguijón",
-    "frFR": "Piqûre",
+    "frFR": "Sabot",
     "itIT": "Pungiglione",
-    "koKR": "쐐기",
-    "plPL": "Żądło",
-    "esMX": "Aguijón",
-    "jaJP": "痛烈",
-    "ptBR": "Picada",
-    "ruRU": "Жало",
-    "zhCN": "钉刺"
+    "koKR": "스팅",
+    "plPL": "Żądło"
   },
   {
     "id": 20642,
@@ -3440,15 +2430,10 @@
     "zhTW": "石塊",
     "deDE": "Stein",
     "esES": "Roca",
-    "frFR": "Pierre",
+    "frFR": "Sacrifice",
     "itIT": "Pietra",
-    "koKR": "돌",
-    "plPL": "Kamień",
-    "esMX": "Piedra",
-    "jaJP": "石",
-    "ptBR": "Pedra",
-    "ruRU": "Камень",
-    "zhCN": "磐石"
+    "koKR": "스톤",
+    "plPL": "Kamień"
   },
   {
     "id": 20643,
@@ -3457,15 +2442,10 @@
     "zhTW": "風暴",
     "deDE": "Sturm",
     "esES": "Tormenta",
-    "frFR": "Orage",
+    "frFR": "Sagesse",
     "itIT": "Ciclone",
-    "koKR": "폭풍",
-    "plPL": "Nawałnica",
-    "esMX": "Tormenta",
-    "jaJP": "嵐",
-    "ptBR": "Tempestade",
-    "ruRU": "Шторм",
-    "zhCN": "风暴"
+    "koKR": "스톰",
+    "plPL": "Burza"
   },
   {
     "id": 20644,
@@ -3474,15 +2454,10 @@
     "zhTW": "力量",
     "deDE": "Stärke",
     "esES": "Fuerza",
-    "frFR": "Force",
+    "frFR": "Safran",
     "itIT": "Forza",
-    "koKR": "강함",
-    "plPL": "Siła",
-    "esMX": "Fuerza",
-    "jaJP": "力",
-    "ptBR": "Força",
-    "ruRU": "Сила",
-    "zhCN": "力量"
+    "koKR": "스트랭쓰",
+    "plPL": "Siła"
   },
   {
     "id": 20645,
@@ -3493,13 +2468,8 @@
     "esES": "Tempestad",
     "frFR": "Tempête",
     "itIT": "Tempesta",
-    "koKR": "비바람",
-    "plPL": "Burza",
-    "esMX": "Tempestad",
-    "jaJP": "波乱",
-    "ptBR": "Tormenta",
-    "ruRU": "Буря",
-    "zhCN": "暴风雨"
+    "koKR": "템페스트",
+    "plPL": "Burza"
   },
   {
     "id": 20646,
@@ -3510,13 +2480,8 @@
     "esES": "Tentación",
     "frFR": "Tentation",
     "itIT": "Tentazione",
-    "koKR": "유혹",
-    "plPL": "Pokusa",
-    "esMX": "Tentación",
-    "jaJP": "誘惑",
-    "ptBR": "Tentação",
-    "ruRU": "Искушение",
-    "zhCN": "诱惑"
+    "koKR": "템프테이션",
+    "plPL": "Kuszenie"
   },
   {
     "id": 20647,
@@ -3527,30 +2492,20 @@
     "esES": "Terror",
     "frFR": "Terreur",
     "itIT": "Orrore",
-    "koKR": "공포",
-    "plPL": "Groza",
-    "esMX": "Terror",
-    "jaJP": "恐怖",
-    "ptBR": "Terror",
-    "ruRU": "Кошмар",
-    "zhCN": "恐惧"
+    "koKR": "테러",
+    "plPL": "Groza"
   },
   {
     "id": 20648,
     "Key": "Runeword143",
     "enUS": "Thirst",
-    "zhTW": "飢渴",
+    "zhTW": "飢餓",
     "deDE": "Durst",
     "esES": "Sed",
-    "frFR": "Soif",
+    "frFR": "Tabac",
     "itIT": "Sete",
-    "koKR": "갈증",
-    "plPL": "Pragnienie",
-    "esMX": "Sed",
-    "jaJP": "渇望",
-    "ptBR": "Sede",
-    "ruRU": "Жажда",
-    "zhCN": "渴求"
+    "koKR": "써스트",
+    "plPL": "Pragnienie"
   },
   {
     "id": 20649,
@@ -3559,32 +2514,22 @@
     "zhTW": "思維",
     "deDE": "Gedanke",
     "esES": "Pensamiento",
-    "frFR": "Stoïque",
+    "frFR": "Tyran",
     "itIT": "Pensiero",
-    "koKR": "사고",
-    "plPL": "Myśl",
-    "esMX": "Pensamiento",
-    "jaJP": "思考",
-    "ptBR": "Pensamento",
-    "ruRU": "Мысль",
-    "zhCN": "思绪"
+    "koKR": "쏘우트",
+    "plPL": "Myśl"
   },
   {
     "id": 20650,
     "Key": "Runeword145",
     "enUS": "Thunder",
-    "zhTW": "雷霆",
+    "zhTW": "雷電",
     "deDE": "Donner",
-    "esES": "Trueno",
-    "frFR": "Tonnerre",
+    "esES": "Truenos",
+    "frFR": "Trouble",
     "itIT": "Tuono",
-    "koKR": "천둥",
-    "plPL": "Grom",
-    "esMX": "Trueno",
-    "jaJP": "稲妻",
-    "ptBR": "Trovão",
-    "ruRU": "Гром",
-    "zhCN": "雷霆"
+    "koKR": "선더",
+    "plPL": "Grom"
   },
   {
     "id": 20651,
@@ -3595,13 +2540,8 @@
     "esES": "Tiempo",
     "frFR": "Temps",
     "itIT": "Tempo",
-    "koKR": "시간",
-    "plPL": "Czas",
-    "esMX": "Tiempo",
-    "jaJP": "時間",
-    "ptBR": "Tempo",
-    "ruRU": "Время",
-    "zhCN": "时光"
+    "koKR": "타임",
+    "plPL": "Czas"
   },
   {
     "id": 20652,
@@ -3612,13 +2552,8 @@
     "esES": "Tradición",
     "frFR": "Tradition",
     "itIT": "Tradizione",
-    "koKR": "전통",
-    "plPL": "Tradycja",
-    "esMX": "Tradición",
-    "jaJP": "伝統",
-    "ptBR": "Tradição",
-    "ruRU": "Традиция",
-    "zhCN": "传统"
+    "koKR": "트래디션",
+    "plPL": "Tradycja"
   },
   {
     "id": 20653,
@@ -3629,13 +2564,8 @@
     "esES": "Traición",
     "frFR": "Traîtrise",
     "itIT": "Tradimento",
-    "koKR": "배신",
-    "plPL": "Zdrada",
-    "esMX": "Traición",
-    "jaJP": "不信",
-    "ptBR": "Deslealdade",
-    "ruRU": "Вероломство",
-    "zhCN": "背叛"
+    "koKR": "트랫셔리",
+    "plPL": "Zdrada"
   },
   {
     "id": 20654,
@@ -3644,49 +2574,34 @@
     "zhTW": "信任",
     "deDE": "Vertrauen",
     "esES": "Confianza",
-    "frFR": "Confiance",
+    "frFR": "Trahison",
     "itIT": "Fiducia",
-    "koKR": "신임",
-    "plPL": "Zaufanie",
-    "esMX": "Confianza",
-    "jaJP": "信頼",
-    "ptBR": "Confiança",
-    "ruRU": "Доверие",
-    "zhCN": "信任"
+    "koKR": "트러스트",
+    "plPL": "Zaufanie"
   },
   {
     "id": 20655,
     "Key": "Runeword150",
     "enUS": "Truth",
-    "zhTW": "真理",
+    "zhTW": "真實",
     "deDE": "Wahrheit",
     "esES": "Verdad",
-    "frFR": "Vérité",
+    "frFR": "Tambourin",
     "itIT": "Verità",
-    "koKR": "진실",
-    "plPL": "Prawda",
-    "esMX": "Verdad",
-    "jaJP": "真実",
-    "ptBR": "Verdade",
-    "ruRU": "Правда",
-    "zhCN": "真理"
+    "koKR": "트루쓰",
+    "plPL": "Prawda "
   },
   {
     "id": 20656,
     "Key": "Runeword151",
     "enUS": "Unbending Will",
-    "zhTW": "不屈意志",
+    "zhTW": "堅定意志",
     "deDE": "Unbeugsamer Wille",
     "esES": "Voluntad de hierro",
-    "frFR": "Volonté inébranlable",
+    "frFR": "Urne",
     "itIT": "Volontà di Ferro",
-    "koKR": "불굴의 의지",
-    "plPL": "Nieugięta Wola",
-    "esMX": "Voluntad inflexible",
-    "jaJP": "恒心",
-    "ptBR": "Determinação",
-    "ruRU": "Непреклонность",
-    "zhCN": "不屈之志"
+    "koKR": "언벤딩 윌",
+    "plPL": "Nieugięta wola"
   },
   {
     "id": 20657,
@@ -3697,13 +2612,8 @@
     "esES": "Valor",
     "frFR": "Valeur",
     "itIT": "Valore",
-    "koKR": "용기",
-    "plPL": "Odwaga",
-    "esMX": "Valor",
-    "jaJP": "勇敢",
-    "ptBR": "Bravura",
-    "ruRU": "Отвага",
-    "zhCN": "勇气"
+    "koKR": "밸러",
+    "plPL": "Odwaga"
   },
   {
     "id": 20658,
@@ -3714,30 +2624,20 @@
     "esES": "Venganza",
     "frFR": "Vengeance",
     "itIT": "Vendetta",
-    "koKR": "복수",
-    "plPL": "Zemsta",
-    "esMX": "Venganza",
-    "jaJP": "報復",
-    "ptBR": "Vingança",
-    "ruRU": "Отмщение",
-    "zhCN": "复仇"
+    "koKR": "벤전스",
+    "plPL": "Zemsta"
   },
   {
     "id": 20659,
     "Key": "Runeword154",
     "enUS": "Venom",
-    "zhTW": "劇毒",
+    "zhTW": "毒牙",
     "deDE": "Geifer",
-    "esES": "Ponzoña",
+    "esES": "Veneno",
     "frFR": "Venin",
     "itIT": "Veleno",
-    "koKR": "맹독",
-    "plPL": "Jad",
-    "esMX": "Veneno",
-    "jaJP": "毒",
-    "ptBR": "Veneno",
-    "ruRU": "Яд",
-    "zhCN": "毒液"
+    "koKR": "베넘",
+    "plPL": "Jad"
   },
   {
     "id": 20660,
@@ -3748,13 +2648,8 @@
     "esES": "Victoria",
     "frFR": "Victoire",
     "itIT": "Vittoria",
-    "koKR": "승리",
-    "plPL": "Zwycięstwo",
-    "esMX": "Victoria",
-    "jaJP": "勝利",
-    "ptBR": "Vitória",
-    "ruRU": "Победа",
-    "zhCN": "胜利"
+    "koKR": "빅토리",
+    "plPL": "Zwycięstwo"
   },
   {
     "id": 20661,
@@ -3762,33 +2657,23 @@
     "enUS": "Voice",
     "zhTW": "聲音",
     "deDE": "Stimme",
-    "esES": "Voz",
+    "esES": "Voz  ",
     "frFR": "Voix",
-    "itIT": "Voce",
-    "koKR": "목소리",
-    "plPL": "Głos",
-    "esMX": "Voz",
-    "jaJP": "声",
-    "ptBR": "Voz",
-    "ruRU": "Голос",
-    "zhCN": "声音"
+    "itIT": "Voce della Ragione",
+    "koKR": "보이스",
+    "plPL": "Głos"
   },
   {
     "id": 20662,
     "Key": "Runeword157",
     "enUS": "Void",
-    "zhTW": "虛無",
+    "zhTW": "虛無之",
     "deDE": "[ms]leerer[fs]leere[ns]leeres[pl]leere",
-    "esES": "Vacío",
-    "frFR": "Vide",
-    "itIT": "Vuoto",
-    "koKR": "공허",
-    "plPL": "Pustka",
-    "esMX": "Vacío",
-    "jaJP": "虚無",
-    "ptBR": "Vazio",
-    "ruRU": "Бездна",
-    "zhCN": "虚空"
+    "esES": "[fs]inválida[ms]inválido[fp]inválidas[mp]inválidos",
+    "frFR": "[ms]nu[mp]nus[fs]nue[fp]nues",
+    "itIT": "[ms]vuoto[fs]vuota[mp]vuoti[fp]vuote",
+    "koKR": "보이드",
+    "plPL": "Pustka"
   },
   {
     "id": 20663,
@@ -3797,15 +2682,10 @@
     "zhTW": "戰爭",
     "deDE": "Krieg",
     "esES": "Guerra",
-    "frFR": "Guerre",
+    "frFR": "Walhalla",
     "itIT": "Guerra",
-    "koKR": "전쟁",
-    "plPL": "Wojna",
-    "esMX": "Guerra",
-    "jaJP": "戦争",
-    "ptBR": "Guerra",
-    "ruRU": "Война",
-    "zhCN": "战争"
+    "koKR": "워",
+    "plPL": "Wojna"
   },
   {
     "id": 20664,
@@ -3813,16 +2693,11 @@
     "enUS": "Water",
     "zhTW": "清水",
     "deDE": "Wasser",
-    "esES": "Agua",
-    "frFR": "Eau",
+    "esES": "Agua ",
+    "frFR": "Walkyrie",
     "itIT": "Acqua",
-    "koKR": "물",
-    "plPL": "Woda",
-    "esMX": "Agua",
-    "jaJP": "水",
-    "ptBR": "Água",
-    "ruRU": "Вода",
-    "zhCN": "源水"
+    "koKR": "워터",
+    "plPL": "Woda"
   },
   {
     "id": 20665,
@@ -3831,15 +2706,10 @@
     "zhTW": "財富",
     "deDE": "Wohlstand",
     "esES": "Riqueza",
-    "frFR": "Richesse",
+    "frFR": "Wisigothe",
     "itIT": "Ricchezza",
-    "koKR": "부",
-    "plPL": "Bogactwo",
-    "esMX": "Riqueza",
-    "jaJP": "富",
-    "ptBR": "Riqueza",
-    "ruRU": "Изобилие",
-    "zhCN": "财富"
+    "koKR": "웰쓰",
+    "plPL": "Bogactwo"
   },
   {
     "id": 20666,
@@ -3848,32 +2718,22 @@
     "zhTW": "低語",
     "deDE": "Flüstern",
     "esES": "Susurro",
-    "frFR": "Murmure",
+    "frFR": "Wapiti",
     "itIT": "Sussurro",
-    "koKR": "속삭임",
-    "plPL": "Szept",
-    "esMX": "Susurro",
-    "jaJP": "囁き",
-    "ptBR": "Sussurro",
-    "ruRU": "Шепот",
-    "zhCN": "低语"
+    "koKR": "휘스퍼",
+    "plPL": "Szept"
   },
   {
     "id": 20667,
     "Key": "Runeword162",
     "enUS": "White",
-    "zhTW": "蒼白",
+    "zhTW": "白色",
     "deDE": "Weiß",
-    "esES": "Blancura",
-    "frFR": "Blancheur",
-    "itIT": "Bianco",
-    "koKR": "순백",
-    "plPL": "Biel",
-    "esMX": "Blanco",
-    "jaJP": "白",
-    "ptBR": "Branco",
-    "ruRU": "Белизна",
-    "zhCN": "白色"
+    "esES": "Blanco",
+    "frFR": "Wali",
+    "itIT": "Bianca",
+    "koKR": "화이트",
+    "plPL": "Biel"
   },
   {
     "id": 20668,
@@ -3882,15 +2742,10 @@
     "zhTW": "輕風",
     "deDE": "Wind",
     "esES": "Viento",
-    "frFR": "Vent",
+    "frFR": "Wallaby",
     "itIT": "Vento",
-    "koKR": "바람",
-    "plPL": "Wiatr",
-    "esMX": "Viento",
-    "jaJP": "風",
-    "ptBR": "Vento",
-    "ruRU": "Ветер",
-    "zhCN": "疾风"
+    "koKR": "윈드",
+    "plPL": "Wiatr"
   },
   {
     "id": 20669,
@@ -3899,15 +2754,10 @@
     "zhTW": "希望之翼",
     "deDE": "Schwingen der Hoffnung",
     "esES": "Alas de esperanza",
-    "frFR": "Ailes de l’espoir",
+    "frFR": "Wax",
     "itIT": "Ali della Speranza",
-    "koKR": "희망의 날개",
-    "plPL": "Wiatr Nadziei",
-    "esMX": "Alas de esperanza",
-    "jaJP": "希望の翼",
-    "ptBR": "Asas da Esperança",
-    "ruRU": "Крылья надежды",
-    "zhCN": "希望之翼"
+    "koKR": "윙스 오브 호프",
+    "plPL": "Wiatr Nadziei"
   },
   {
     "id": 20670,
@@ -3916,15 +2766,10 @@
     "zhTW": "智慧",
     "deDE": "Weisheit",
     "esES": "Sabiduría",
-    "frFR": "Sagesse",
+    "frFR": "Wharf",
     "itIT": "Saggezza",
-    "koKR": "지혜",
-    "plPL": "Mądrość",
-    "esMX": "Sabiduría",
-    "jaJP": "英知",
-    "ptBR": "Sabedoria",
-    "ruRU": "Мудрость",
-    "zhCN": "智慧"
+    "koKR": "위즈덤",
+    "plPL": "Mądrość"
   },
   {
     "id": 20671,
@@ -3933,15 +2778,10 @@
     "zhTW": "悲痛",
     "deDE": "Unglück",
     "esES": "Aflicción",
-    "frFR": "Malheur",
+    "frFR": "Wolfram",
     "itIT": "Pena",
-    "koKR": "재난",
-    "plPL": "Nieszczęście",
-    "esMX": "Aflicción",
-    "jaJP": "苦悩",
-    "ptBR": "Angústia",
-    "ruRU": "Горе",
-    "zhCN": "灾祸"
+    "koKR": "우우",
+    "plPL": "Nieszczęście"
   },
   {
     "id": 20672,
@@ -3950,15 +2790,10 @@
     "zhTW": "驚奇",
     "deDE": "Wunder",
     "esES": "Asombro",
-    "frFR": "Merveille",
+    "frFR": "Wigwam",
     "itIT": "Meraviglia",
-    "koKR": "경이",
-    "plPL": "Cud",
-    "esMX": "Asombro",
-    "jaJP": "驚異",
-    "ptBR": "Fascínio",
-    "ruRU": "Чудо",
-    "zhCN": "奇迹"
+    "koKR": "원더",
+    "plPL": "Cud"
   },
   {
     "id": 20673,
@@ -3967,15 +2802,10 @@
     "zhTW": "憤怒",
     "deDE": "Wut",
     "esES": "Ira",
-    "frFR": "Courroux",
+    "frFR": "Wendigo",
     "itIT": "Ira",
-    "koKR": "진노",
-    "plPL": "Gniew",
-    "esMX": "Ira",
-    "jaJP": "激怒",
-    "ptBR": "Ira",
-    "ruRU": "Гнев",
-    "zhCN": "怒火"
+    "koKR": "래쓰",
+    "plPL": "Gniew"
   },
   {
     "id": 20674,
@@ -3984,15 +2814,10 @@
     "zhTW": "年輕",
     "deDE": "Jugend",
     "esES": "Juventud",
-    "frFR": "Jeunesse",
+    "frFR": "Yoga",
     "itIT": "Gioventù",
-    "koKR": "젊음",
-    "plPL": "Młodość",
-    "esMX": "Juventud",
-    "jaJP": "若さ",
-    "ptBR": "Juventude",
-    "ruRU": "Юность",
-    "zhCN": "青春"
+    "koKR": "유쓰",
+    "plPL": "Młodość"
   },
   {
     "id": 20675,
@@ -4002,166 +2827,8 @@
     "deDE": "Zephyr",
     "esES": "Céfiro",
     "frFR": "Zéphyr",
-    "itIT": "Zefiro",
-    "koKR": "서풍",
-    "plPL": "Zefir",
-    "esMX": "Céfiro",
-    "jaJP": "軟風",
-    "ptBR": "Zefir",
-    "ruRU": "Бриз",
-    "zhCN": "和风"
-  },
-  {
-    "id": 27360,
-    "Key": "Runeword171",
-    "enUS": "Hustle",
-    "zhTW": "催促",
-    "deDE": "Hetze",
-    "esES": "Apremio",
-    "frFR": "Tumulte",
-    "itIT": "Imbroglio",
-    "koKR": "투지",
-    "plPL": "Zgiełk",
-    "esMX": "Apuro",
-    "jaJP": "発奮",
-    "ptBR": "Agitação",
-    "ruRU": "Переполох",
-    "zhCN": "喧嚣"
-  },
-  {
-    "id": 27361,
-    "Key": "Runeword172",
-    "enUS": "Hustle",
-    "zhTW": "催促",
-    "deDE": "Hetze",
-    "esES": "Apremio",
-    "frFR": "Tumulte",
-    "itIT": "Imbroglio",
-    "koKR": "투지",
-    "plPL": "Zgiełk",
-    "esMX": "Apuro",
-    "jaJP": "発奮",
-    "ptBR": "Agitação",
-    "ruRU": "Переполох",
-    "zhCN": "喧嚣"
-  },
-  {
-    "id": 27362,
-    "Key": "Runeword173",
-    "enUS": "Mosaic",
-    "zhTW": "嵌飾",
-    "deDE": "Mosaik",
-    "esES": "Mosaico",
-    "frFR": "Mosaïque",
-    "itIT": "Mosaico",
-    "koKR": "모자이크",
-    "plPL": "Mozaika",
-    "esMX": "Mosaico",
-    "jaJP": "坩堝",
-    "ptBR": "Mosaico",
-    "ruRU": "Мозаика",
-    "zhCN": "模糊"
-  },
-  {
-    "id": 27363,
-    "Key": "Runeword174",
-    "enUS": "Metamorphosis",
-    "zhTW": "變化",
-    "deDE": "Metamorphose",
-    "esES": "Metamorfosis",
-    "frFR": "Métamorphose",
-    "itIT": "Metamorfosi",
-    "koKR": "탈태",
-    "plPL": "Metamorfoza",
-    "esMX": "Metamorfosis",
-    "jaJP": "変容",
-    "ptBR": "Metamorfose",
-    "ruRU": "Метаморфоза",
-    "zhCN": "变形"
-  },
-  {
-    "id": 27364,
-    "Key": "Runeword175",
-    "enUS": "Ground",
-    "zhTW": "接地",
-    "deDE": "Boden",
-    "esES": "Tierra",
-    "frFR": "Terre",
-    "itIT": "Suolo",
-    "koKR": "접지",
-    "plPL": "Grunt",
-    "esMX": "Suelo",
-    "jaJP": "大地",
-    "ptBR": "Solo",
-    "ruRU": "Земля",
-    "zhCN": "接地"
-  },
-  {
-    "id": 27365,
-    "Key": "Runeword176",
-    "enUS": "Temper",
-    "zhTW": "和緩",
-    "deDE": "Temperament",
-    "esES": "Temperamento",
-    "frFR": "Tempérament",
-    "itIT": "Tempra",
-    "koKR": "담금질",
-    "plPL": "Charakter",
-    "esMX": "Ira",
-    "jaJP": "沈着",
-    "ptBR": "Índole",
-    "ruRU": "Закалка",
-    "zhCN": "淬火"
-  },
-  {
-    "id": 27366,
-    "Key": "Runeword177",
-    "enUS": "Hearth",
-    "zhTW": "火爐",
-    "deDE": "Heim",
-    "esES": "Hogar",
-    "frFR": "Âtre",
-    "itIT": "Focolare",
-    "koKR": "화로",
-    "plPL": "Palenisko",
-    "esMX": "Fogón",
-    "jaJP": "炉辺",
-    "ptBR": "Lar",
-    "ruRU": "Очаг",
-    "zhCN": "壁炉"
-  },
-  {
-    "id": 27367,
-    "Key": "Runeword178",
-    "enUS": "Cure",
-    "zhTW": "治癒",
-    "deDE": "Heilung",
-    "esES": "Cura",
-    "frFR": "Remède",
-    "itIT": "Cura",
-    "koKR": "치료",
-    "plPL": "Remedium",
-    "esMX": "Cura",
-    "jaJP": "治癒",
-    "ptBR": "Cura",
-    "ruRU": "Лекарство",
-    "zhCN": "解药"
-  },
-  {
-    "id": 27368,
-    "Key": "Runeword179",
-    "enUS": "Bulwark",
-    "zhTW": "壁壘",
-    "deDE": "Bollwerk",
-    "esES": "Baluarte",
-    "frFR": "Rempart",
-    "itIT": "Baluardo",
-    "koKR": "방벽",
-    "plPL": "Szaniec",
-    "esMX": "Baluarte",
-    "jaJP": "防塁",
-    "ptBR": "Bastião",
-    "ruRU": "Оплот",
-    "zhCN": "壁垒"
+    "itIT": "Zaffiro",
+    "koKR": "제퍼",
+    "plPL": "Zefir"
   }
 ]
