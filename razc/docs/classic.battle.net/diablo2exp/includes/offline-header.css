@@ -1,0 +1,5 @@
+/* The offline archive does not include assets for the global Battle.net bar. */
+.anylinkcss,
+table:has(> tbody > tr > td > a > img[src$="/thin_logo.gif"]) {
+  display: none;
+}
