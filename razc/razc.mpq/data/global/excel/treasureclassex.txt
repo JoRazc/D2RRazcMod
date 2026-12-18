@@ -1171,9 +1171,9 @@ Countess Item (H) Desecrated D			5					19	gld,mul=2048	11	Act 5 (H) Equip A	19	A
 Countess Item (H) Desecrated E			5					19	gld,mul=2048	11	Act 5 (H) Equip B	19	Act 5 (H) Junk	15	Act 5 (H) Good	3	pk1	2																				0
 Countess Item (H) Desecrated F			5					19	gld,mul=2048	11	Act 5 (H) Equip C	19	Act 5 (H) Junk	15	Act 5 (H) Good	3	pk1	2																				0
 Countess			-2	883	883	883	1024	0	Countess Item	1	Countess Rune	1																										0
-Countess Rune (H) Desecrated A			1					0	r13	10	r14	9	r15	8	r16	7	r17	6	r18	5	r19	4	r20	3	r21	2	r22	1										0
-Countess Rune (H) Desecrated B			1					0	Countess Rune (H) Desecrated A	100	r23	9	r24	8	r25	7	r26	6	r27	5	r28	4	r29	3	r30	2	r31	1										0
-Countess Rune (H) Desecrated C			1					0	Countess Rune (H) Desecrated B	100	r32	2	r33	1																								0
+Countess Rune (H) Desecrated A			1					0	r13	21	r14	20	r15	19	r16	18	r17	17	r18	16	r19	15	r20	14														0
+Countess Rune (H) Desecrated B			1					0	Countess Rune (H) Desecrated A	140	r21	13	r22	12	r23	11	r24	10	r25	9	r26	8	r27	7	r28	6												0
+Countess Rune (H) Desecrated C			1					0	Countess Rune (H) Desecrated B	216	r29	5	r30	4	r31	3	r32	2	r33	1																		0
 Countess Desecrated A	35	11	-2	883	883	883	1024	0	Countess Item Desecrated A	1	Countess Rune	1																										0
 Countess Desecrated B	35	34	-2	883	883	883	1024	0	Countess Item Desecrated B	1	Countess Rune	1																										0
 Countess Desecrated C	35	48	-2	883	883	883	1024	0	Countess Item Desecrated C	1	Countess Rune	1																										0
@@ -1182,11 +1182,11 @@ Countess (N) Desecrated A	35	45	-2	883	883	983	1024	0	Countess Item (N) Desecrat
 Countess (N) Desecrated B	35	59	-2	883	883	983	1024	0	Countess Item (N) Desecrated B	1	Countess Rune (N)	1																										0
 Countess (N) Desecrated C	35	73	-2	883	883	983	1024	0	Countess Item (N) Desecrated C	1	Countess Rune (N)	1																										0
 Countess (H)			-2	883	883	983	1024	0	Countess Item (H)	1	Countess Rune (H)	1																										0
-Countess (H) Desecrated A	35	82	-2	883	883	983	1024	0	Countess Item (H) Desecrated A	1	Countess Rune (H) Desecrated A	1																										0
-Countess (H) Desecrated B	35	84	-2	883	883	983	1024	0	Countess Item (H) Desecrated B	1	Countess Rune (H) Desecrated A	1																										0
-Countess (H) Desecrated C	35	87	-2	883	883	983	1024	0	Countess Item (H) Desecrated C	1	Countess Rune (H) Desecrated A	1																										0
-Countess (H) Desecrated D	35	90	-2	883	883	983	1024	0	Countess Item (H) Desecrated D	1	Countess Rune (H) Desecrated B	1																										0
-Countess (H) Desecrated E	35	93	-2	883	883	983	1024	0	Countess Item (H) Desecrated E	1	Countess Rune (H) Desecrated B	1																										0
+Countess (H) Desecrated A	35	82	-2	883	883	983	1024	0	Countess Item (H) Desecrated A	1	Countess Rune (H) Desecrated C	1																										0
+Countess (H) Desecrated B	35	84	-2	883	883	983	1024	0	Countess Item (H) Desecrated B	1	Countess Rune (H) Desecrated C	1																										0
+Countess (H) Desecrated C	35	87	-2	883	883	983	1024	0	Countess Item (H) Desecrated C	1	Countess Rune (H) Desecrated C	1																										0
+Countess (H) Desecrated D	35	90	-2	883	883	983	1024	0	Countess Item (H) Desecrated D	1	Countess Rune (H) Desecrated C	1																										0
+Countess (H) Desecrated E	35	93	-2	883	883	983	1024	0	Countess Item (H) Desecrated E	1	Countess Rune (H) Desecrated C	1																										0
 Countess (H) Desecrated F	35	96	-2	883	883	983	1024	0	Countess Item (H) Desecrated F	1	Countess Rune (H) Desecrated C	1																										0
 Uber Andariel			-2	1024	1024			0	dhn	1	Uber Item	1																										0
 Uber Duriel			-2	1024	1024			0	bey	1	Uber Item	1																										0
